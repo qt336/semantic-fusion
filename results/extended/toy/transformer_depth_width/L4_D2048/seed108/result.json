@@ -1,0 +1,319 @@
+{
+  "architecture": "transformer",
+  "layers": 4,
+  "width": 2048,
+  "heads": 8,
+  "seed": 108,
+  "completed_epochs": 1200,
+  "parameters": 202813776,
+  "elapsed_seconds": 190786.79286852013,
+  "baseline": {
+    "arithmetic_0": {
+      "n": 4096,
+      "accuracy": 1.0,
+      "counts": {
+        "correct": 4096,
+        "first": 0,
+        "eos": 0,
+        "other": 0
+      },
+      "rates": {
+        "correct": 1.0,
+        "first": 0.0,
+        "eos": 0.0,
+        "other": 0.0
+      }
+    },
+    "arithmetic_1": {
+      "n": 4096,
+      "accuracy": 1.0,
+      "counts": {
+        "correct": 4096,
+        "first": 0,
+        "eos": 0,
+        "other": 0
+      },
+      "rates": {
+        "correct": 1.0,
+        "first": 0.0,
+        "eos": 0.0,
+        "other": 0.0
+      }
+    },
+    "arithmetic_2": {
+      "n": 4096,
+      "accuracy": 1.0,
+      "counts": {
+        "correct": 4096,
+        "first": 0,
+        "eos": 0,
+        "other": 0
+      },
+      "rates": {
+        "correct": 1.0,
+        "first": 0.0,
+        "eos": 0.0,
+        "other": 0.0
+      }
+    },
+    "control_a1b": {
+      "n": 2560,
+      "accuracy": 0.594921875,
+      "counts": {
+        "correct": 1523,
+        "first": 1037,
+        "eos": 0,
+        "other": 0
+      },
+      "rates": {
+        "correct": 0.594921875,
+        "first": 0.405078125,
+        "eos": 0.0,
+        "other": 0.0
+      }
+    },
+    "control_a2b": {
+      "n": 2560,
+      "accuracy": 0.666015625,
+      "counts": {
+        "correct": 1705,
+        "first": 854,
+        "eos": 0,
+        "other": 1
+      },
+      "rates": {
+        "correct": 0.666015625,
+        "first": 0.33359375,
+        "eos": 0.0,
+        "other": 0.000390625
+      }
+    },
+    "semantic_0": {
+      "n": 2560,
+      "accuracy": 0.425390625,
+      "counts": {
+        "correct": 1089,
+        "first": 1186,
+        "eos": 0,
+        "other": 285
+      },
+      "rates": {
+        "correct": 0.425390625,
+        "first": 0.46328125,
+        "eos": 0.0,
+        "other": 0.111328125
+      }
+    },
+    "semantic_1": {
+      "n": 2560,
+      "accuracy": 0.478515625,
+      "counts": {
+        "correct": 1225,
+        "first": 896,
+        "eos": 0,
+        "other": 439
+      },
+      "rates": {
+        "correct": 0.478515625,
+        "first": 0.35,
+        "eos": 0.0,
+        "other": 0.171484375
+      }
+    },
+    "semantic_2": {
+      "n": 2560,
+      "accuracy": 0.42578125,
+      "counts": {
+        "correct": 1090,
+        "first": 1250,
+        "eos": 0,
+        "other": 220
+      },
+      "rates": {
+        "correct": 0.42578125,
+        "first": 0.48828125,
+        "eos": 0.0,
+        "other": 0.0859375
+      }
+    },
+    "standard": {
+      "n": 2000,
+      "accuracy": 0.6785,
+      "counts": {
+        "correct": 1357,
+        "first": 0,
+        "eos": 0,
+        "other": 643
+      },
+      "rates": {
+        "correct": 0.6785,
+        "first": 0.0,
+        "eos": 0.0,
+        "other": 0.3215
+      }
+    },
+    "arithmetic": {
+      "n": 12288,
+      "counts": {
+        "correct": 12288,
+        "first": 0,
+        "eos": 0,
+        "other": 0
+      },
+      "accuracy": 1.0,
+      "rates": {
+        "correct": 1.0,
+        "first": 0.0,
+        "eos": 0.0,
+        "other": 0.0
+      }
+    },
+    "semantic": {
+      "n": 7680,
+      "counts": {
+        "correct": 3404,
+        "first": 3332,
+        "eos": 0,
+        "other": 944
+      },
+      "accuracy": 0.4432291666666667,
+      "rates": {
+        "correct": 0.4432291666666667,
+        "first": 0.43385416666666665,
+        "eos": 0.0,
+        "other": 0.12291666666666666
+      }
+    }
+  },
+  "layer0_attention_edge_masked": {
+    "arithmetic_0": {
+      "n": 4096,
+      "accuracy": 0.898681640625,
+      "counts": {
+        "correct": 3681,
+        "first": 2,
+        "eos": 0,
+        "other": 413
+      },
+      "rates": {
+        "correct": 0.898681640625,
+        "first": 0.00048828125,
+        "eos": 0.0,
+        "other": 0.100830078125
+      }
+    },
+    "arithmetic_1": {
+      "n": 4096,
+      "accuracy": 0.93017578125,
+      "counts": {
+        "correct": 3810,
+        "first": 0,
+        "eos": 0,
+        "other": 286
+      },
+      "rates": {
+        "correct": 0.93017578125,
+        "first": 0.0,
+        "eos": 0.0,
+        "other": 0.06982421875
+      }
+    },
+    "arithmetic_2": {
+      "n": 4096,
+      "accuracy": 0.588134765625,
+      "counts": {
+        "correct": 2409,
+        "first": 7,
+        "eos": 0,
+        "other": 1680
+      },
+      "rates": {
+        "correct": 0.588134765625,
+        "first": 0.001708984375,
+        "eos": 0.0,
+        "other": 0.41015625
+      }
+    },
+    "semantic_0": {
+      "n": 2560,
+      "accuracy": 0.43984375,
+      "counts": {
+        "correct": 1126,
+        "first": 1142,
+        "eos": 0,
+        "other": 292
+      },
+      "rates": {
+        "correct": 0.43984375,
+        "first": 0.44609375,
+        "eos": 0.0,
+        "other": 0.1140625
+      }
+    },
+    "semantic_1": {
+      "n": 2560,
+      "accuracy": 0.48203125,
+      "counts": {
+        "correct": 1234,
+        "first": 891,
+        "eos": 0,
+        "other": 435
+      },
+      "rates": {
+        "correct": 0.48203125,
+        "first": 0.348046875,
+        "eos": 0.0,
+        "other": 0.169921875
+      }
+    },
+    "semantic_2": {
+      "n": 2560,
+      "accuracy": 0.4640625,
+      "counts": {
+        "correct": 1188,
+        "first": 1154,
+        "eos": 0,
+        "other": 218
+      },
+      "rates": {
+        "correct": 0.4640625,
+        "first": 0.45078125,
+        "eos": 0.0,
+        "other": 0.08515625
+      }
+    },
+    "arithmetic": {
+      "n": 12288,
+      "counts": {
+        "correct": 9900,
+        "first": 9,
+        "eos": 0,
+        "other": 2379
+      },
+      "accuracy": 0.8056640625,
+      "rates": {
+        "correct": 0.8056640625,
+        "first": 0.000732421875,
+        "eos": 0.0,
+        "other": 0.193603515625
+      }
+    },
+    "semantic": {
+      "n": 7680,
+      "counts": {
+        "correct": 3548,
+        "first": 3187,
+        "eos": 0,
+        "other": 945
+      },
+      "accuracy": 0.46197916666666666,
+      "rates": {
+        "correct": 0.46197916666666666,
+        "first": 0.41497395833333334,
+        "eos": 0.0,
+        "other": 0.123046875
+      }
+    }
+  },
+  "small_smoke_test": false
+}
