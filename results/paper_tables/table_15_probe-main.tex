@@ -1,13 +1,13 @@
 \begin{table}[H]
 \centering\revisioncolor\small
 \setlength{\tabcolsep}{5pt}
-\caption{Probe decoding accuracy for $b$ (\%), averaged over three frozen models. The Softmax probe is trained on 84,736 ordinary examples. Ordinary denotes the independent 10,592-example test of ordinary combinations. Masked removes only the first-block attention edge for operator inputs; held-out refers to ordinary pairs $(9,10)$ and $(15,20)$ excluded from the Transformer retrieval training. These are probe predictions, not model-generated answers.}
+\caption{Probe decoding accuracy for $b$ (\%), averaged over three frozen models, using $z_b=h_b^{(1)}-e_b$. The Softmax probe is trained on 21,184 ordinary examples. Ordinary denotes the independent 2,648-example test. Masked blocks the first-block $b\leftarrow a$ edge and reuses the same reader; held-out denotes ordinary pairs $(9,10)$ and $(15,20)$ excluded from Transformer retrieval training. These are probe predictions, not model-generated answers.}
 \label{tab:probe-main}
 \begin{tabular}{@{}lrrrr@{}}
 \toprule
 Reader & Ordinary & Operators & Masked & Held-out \\
 \midrule
-Softmax (84,736 examples) & 77.44 & 5.68 & 70.82 & 46.18 \\
+Softmax (21,184 examples) & 99.87 & 41.14 & 94.34 & 100.00 \\
 \bottomrule
 \end{tabular}
 \end{table}

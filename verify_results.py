@@ -144,7 +144,7 @@ def main():
     llm_rows = verify_llm()
     runs, conditions, predictions = verify_toy()
     tables = read_json(ROOT / 'results/paper_tables/index.json')
-    assert sorted(t['number'] for t in tables) == list(range(1, 20))
+    assert sorted(t['number'] for t in tables) == list(range(1, 21))
     for table in tables:
         assert hashlib.sha256((ROOT / table['path']).read_bytes()).hexdigest() == table['sha256'], table['path']
     report = {'status': 'passed', 'llm_responses_rescored': llm_rows, 'toy_runs_verified': len(runs),

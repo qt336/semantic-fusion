@@ -1,0 +1,722 @@
+[
+  {
+    "language": "en",
+    "read": "attention",
+    "mask": "baseline",
+    "split": "ordinary",
+    "n": 200,
+    "correct": 189,
+    "accuracy": 94.5,
+    "epoch": 99
+  },
+  {
+    "language": "en",
+    "read": "attention",
+    "mask": "baseline",
+    "split": "repaired",
+    "n": 25,
+    "correct": 24,
+    "accuracy": 96.0,
+    "epoch": 99
+  },
+  {
+    "language": "en",
+    "read": "attention",
+    "mask": "baseline",
+    "split": "semantic",
+    "n": 25,
+    "correct": 13,
+    "accuracy": 52.0,
+    "epoch": 99
+  },
+  {
+    "language": "en",
+    "read": "attention",
+    "mask": "layer16_only",
+    "split": "ordinary",
+    "n": 200,
+    "correct": 189,
+    "accuracy": 94.5,
+    "epoch": 99
+  },
+  {
+    "language": "en",
+    "read": "attention",
+    "mask": "layer16_only",
+    "split": "repaired",
+    "n": 25,
+    "correct": 25,
+    "accuracy": 100.0,
+    "epoch": 99
+  },
+  {
+    "language": "en",
+    "read": "attention",
+    "mask": "layer16_only",
+    "split": "semantic",
+    "n": 25,
+    "correct": 15,
+    "accuracy": 60.0,
+    "epoch": 99
+  },
+  {
+    "language": "en",
+    "read": "attention",
+    "mask": "layers1_16",
+    "split": "ordinary",
+    "n": 200,
+    "correct": 176,
+    "accuracy": 88.0,
+    "epoch": 99
+  },
+  {
+    "language": "en",
+    "read": "attention",
+    "mask": "layers1_16",
+    "split": "repaired",
+    "n": 25,
+    "correct": 22,
+    "accuracy": 88.0,
+    "epoch": 99
+  },
+  {
+    "language": "en",
+    "read": "attention",
+    "mask": "layers1_16",
+    "split": "semantic",
+    "n": 25,
+    "correct": 22,
+    "accuracy": 88.0,
+    "epoch": 99
+  },
+  {
+    "language": "en",
+    "read": "attention_recomputed_mlp",
+    "mask": "baseline",
+    "split": "ordinary",
+    "n": 200,
+    "correct": 173,
+    "accuracy": 86.5,
+    "epoch": 100
+  },
+  {
+    "language": "en",
+    "read": "attention_recomputed_mlp",
+    "mask": "baseline",
+    "split": "repaired",
+    "n": 25,
+    "correct": 21,
+    "accuracy": 84.0,
+    "epoch": 100
+  },
+  {
+    "language": "en",
+    "read": "attention_recomputed_mlp",
+    "mask": "baseline",
+    "split": "semantic",
+    "n": 25,
+    "correct": 10,
+    "accuracy": 40.0,
+    "epoch": 100
+  },
+  {
+    "language": "en",
+    "read": "attention_recomputed_mlp",
+    "mask": "layer16_only",
+    "split": "ordinary",
+    "n": 200,
+    "correct": 173,
+    "accuracy": 86.5,
+    "epoch": 100
+  },
+  {
+    "language": "en",
+    "read": "attention_recomputed_mlp",
+    "mask": "layer16_only",
+    "split": "repaired",
+    "n": 25,
+    "correct": 21,
+    "accuracy": 84.0,
+    "epoch": 100
+  },
+  {
+    "language": "en",
+    "read": "attention_recomputed_mlp",
+    "mask": "layer16_only",
+    "split": "semantic",
+    "n": 25,
+    "correct": 10,
+    "accuracy": 40.0,
+    "epoch": 100
+  },
+  {
+    "language": "en",
+    "read": "attention_recomputed_mlp",
+    "mask": "layers1_16",
+    "split": "ordinary",
+    "n": 200,
+    "correct": 128,
+    "accuracy": 64.0,
+    "epoch": 100
+  },
+  {
+    "language": "en",
+    "read": "attention_recomputed_mlp",
+    "mask": "layers1_16",
+    "split": "repaired",
+    "n": 25,
+    "correct": 16,
+    "accuracy": 64.0,
+    "epoch": 100
+  },
+  {
+    "language": "en",
+    "read": "attention_recomputed_mlp",
+    "mask": "layers1_16",
+    "split": "semantic",
+    "n": 25,
+    "correct": 16,
+    "accuracy": 64.0,
+    "epoch": 100
+  },
+  {
+    "language": "en",
+    "read": "normal_minus_embedding",
+    "mask": "baseline",
+    "split": "ordinary",
+    "n": 200,
+    "correct": 200,
+    "accuracy": 100.0,
+    "epoch": 100
+  },
+  {
+    "language": "en",
+    "read": "normal_minus_embedding",
+    "mask": "baseline",
+    "split": "repaired",
+    "n": 25,
+    "correct": 25,
+    "accuracy": 100.0,
+    "epoch": 100
+  },
+  {
+    "language": "en",
+    "read": "normal_minus_embedding",
+    "mask": "baseline",
+    "split": "semantic",
+    "n": 25,
+    "correct": 22,
+    "accuracy": 88.0,
+    "epoch": 100
+  },
+  {
+    "language": "en",
+    "read": "normal_minus_embedding",
+    "mask": "layer16_only",
+    "split": "ordinary",
+    "n": 200,
+    "correct": 200,
+    "accuracy": 100.0,
+    "epoch": 100
+  },
+  {
+    "language": "en",
+    "read": "normal_minus_embedding",
+    "mask": "layer16_only",
+    "split": "repaired",
+    "n": 25,
+    "correct": 25,
+    "accuracy": 100.0,
+    "epoch": 100
+  },
+  {
+    "language": "en",
+    "read": "normal_minus_embedding",
+    "mask": "layer16_only",
+    "split": "semantic",
+    "n": 25,
+    "correct": 23,
+    "accuracy": 92.0,
+    "epoch": 100
+  },
+  {
+    "language": "en",
+    "read": "normal_minus_embedding",
+    "mask": "layers1_16",
+    "split": "ordinary",
+    "n": 200,
+    "correct": 200,
+    "accuracy": 100.0,
+    "epoch": 100
+  },
+  {
+    "language": "en",
+    "read": "normal_minus_embedding",
+    "mask": "layers1_16",
+    "split": "repaired",
+    "n": 25,
+    "correct": 25,
+    "accuracy": 100.0,
+    "epoch": 100
+  },
+  {
+    "language": "en",
+    "read": "normal_minus_embedding",
+    "mask": "layers1_16",
+    "split": "semantic",
+    "n": 25,
+    "correct": 25,
+    "accuracy": 100.0,
+    "epoch": 100
+  },
+  {
+    "language": "en",
+    "read": "attention_plus_native_mlp",
+    "mask": "baseline",
+    "split": "ordinary",
+    "n": 200,
+    "correct": 199,
+    "accuracy": 99.5,
+    "epoch": 100
+  },
+  {
+    "language": "en",
+    "read": "attention_plus_native_mlp",
+    "mask": "baseline",
+    "split": "repaired",
+    "n": 25,
+    "correct": 24,
+    "accuracy": 96.0,
+    "epoch": 100
+  },
+  {
+    "language": "en",
+    "read": "attention_plus_native_mlp",
+    "mask": "baseline",
+    "split": "semantic",
+    "n": 25,
+    "correct": 19,
+    "accuracy": 76.0,
+    "epoch": 100
+  },
+  {
+    "language": "en",
+    "read": "attention_plus_native_mlp",
+    "mask": "layer16_only",
+    "split": "ordinary",
+    "n": 200,
+    "correct": 198,
+    "accuracy": 99.0,
+    "epoch": 100
+  },
+  {
+    "language": "en",
+    "read": "attention_plus_native_mlp",
+    "mask": "layer16_only",
+    "split": "repaired",
+    "n": 25,
+    "correct": 24,
+    "accuracy": 96.0,
+    "epoch": 100
+  },
+  {
+    "language": "en",
+    "read": "attention_plus_native_mlp",
+    "mask": "layer16_only",
+    "split": "semantic",
+    "n": 25,
+    "correct": 20,
+    "accuracy": 80.0,
+    "epoch": 100
+  },
+  {
+    "language": "en",
+    "read": "attention_plus_native_mlp",
+    "mask": "layers1_16",
+    "split": "ordinary",
+    "n": 200,
+    "correct": 200,
+    "accuracy": 100.0,
+    "epoch": 100
+  },
+  {
+    "language": "en",
+    "read": "attention_plus_native_mlp",
+    "mask": "layers1_16",
+    "split": "repaired",
+    "n": 25,
+    "correct": 25,
+    "accuracy": 100.0,
+    "epoch": 100
+  },
+  {
+    "language": "en",
+    "read": "attention_plus_native_mlp",
+    "mask": "layers1_16",
+    "split": "semantic",
+    "n": 25,
+    "correct": 25,
+    "accuracy": 100.0,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "attention",
+    "mask": "baseline",
+    "split": "ordinary",
+    "n": 520,
+    "correct": 448,
+    "accuracy": 86.15384615384616,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "attention",
+    "mask": "baseline",
+    "split": "repaired",
+    "n": 118,
+    "correct": 70,
+    "accuracy": 59.32203389830509,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "attention",
+    "mask": "baseline",
+    "split": "semantic",
+    "n": 118,
+    "correct": 47,
+    "accuracy": 39.83050847457627,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "attention",
+    "mask": "layer16_only",
+    "split": "ordinary",
+    "n": 520,
+    "correct": 409,
+    "accuracy": 78.65384615384616,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "attention",
+    "mask": "layer16_only",
+    "split": "repaired",
+    "n": 118,
+    "correct": 63,
+    "accuracy": 53.389830508474574,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "attention",
+    "mask": "layer16_only",
+    "split": "semantic",
+    "n": 118,
+    "correct": 41,
+    "accuracy": 34.74576271186441,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "attention",
+    "mask": "layers1_16",
+    "split": "ordinary",
+    "n": 520,
+    "correct": 136,
+    "accuracy": 26.153846153846153,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "attention",
+    "mask": "layers1_16",
+    "split": "repaired",
+    "n": 118,
+    "correct": 36,
+    "accuracy": 30.508474576271187,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "attention",
+    "mask": "layers1_16",
+    "split": "semantic",
+    "n": 118,
+    "correct": 36,
+    "accuracy": 30.508474576271187,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "attention_recomputed_mlp",
+    "mask": "baseline",
+    "split": "ordinary",
+    "n": 520,
+    "correct": 409,
+    "accuracy": 78.65384615384616,
+    "epoch": 86
+  },
+  {
+    "language": "zh",
+    "read": "attention_recomputed_mlp",
+    "mask": "baseline",
+    "split": "repaired",
+    "n": 118,
+    "correct": 58,
+    "accuracy": 49.152542372881356,
+    "epoch": 86
+  },
+  {
+    "language": "zh",
+    "read": "attention_recomputed_mlp",
+    "mask": "baseline",
+    "split": "semantic",
+    "n": 118,
+    "correct": 36,
+    "accuracy": 30.508474576271187,
+    "epoch": 86
+  },
+  {
+    "language": "zh",
+    "read": "attention_recomputed_mlp",
+    "mask": "layer16_only",
+    "split": "ordinary",
+    "n": 520,
+    "correct": 362,
+    "accuracy": 69.61538461538461,
+    "epoch": 86
+  },
+  {
+    "language": "zh",
+    "read": "attention_recomputed_mlp",
+    "mask": "layer16_only",
+    "split": "repaired",
+    "n": 118,
+    "correct": 56,
+    "accuracy": 47.45762711864407,
+    "epoch": 86
+  },
+  {
+    "language": "zh",
+    "read": "attention_recomputed_mlp",
+    "mask": "layer16_only",
+    "split": "semantic",
+    "n": 118,
+    "correct": 41,
+    "accuracy": 34.74576271186441,
+    "epoch": 86
+  },
+  {
+    "language": "zh",
+    "read": "attention_recomputed_mlp",
+    "mask": "layers1_16",
+    "split": "ordinary",
+    "n": 520,
+    "correct": 72,
+    "accuracy": 13.846153846153847,
+    "epoch": 86
+  },
+  {
+    "language": "zh",
+    "read": "attention_recomputed_mlp",
+    "mask": "layers1_16",
+    "split": "repaired",
+    "n": 118,
+    "correct": 20,
+    "accuracy": 16.949152542372882,
+    "epoch": 86
+  },
+  {
+    "language": "zh",
+    "read": "attention_recomputed_mlp",
+    "mask": "layers1_16",
+    "split": "semantic",
+    "n": 118,
+    "correct": 20,
+    "accuracy": 16.949152542372882,
+    "epoch": 86
+  },
+  {
+    "language": "zh",
+    "read": "normal_minus_embedding",
+    "mask": "baseline",
+    "split": "ordinary",
+    "n": 520,
+    "correct": 519,
+    "accuracy": 99.8076923076923,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "normal_minus_embedding",
+    "mask": "baseline",
+    "split": "repaired",
+    "n": 118,
+    "correct": 115,
+    "accuracy": 97.45762711864407,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "normal_minus_embedding",
+    "mask": "baseline",
+    "split": "semantic",
+    "n": 118,
+    "correct": 114,
+    "accuracy": 96.61016949152543,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "normal_minus_embedding",
+    "mask": "layer16_only",
+    "split": "ordinary",
+    "n": 520,
+    "correct": 518,
+    "accuracy": 99.61538461538461,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "normal_minus_embedding",
+    "mask": "layer16_only",
+    "split": "repaired",
+    "n": 118,
+    "correct": 115,
+    "accuracy": 97.45762711864407,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "normal_minus_embedding",
+    "mask": "layer16_only",
+    "split": "semantic",
+    "n": 118,
+    "correct": 114,
+    "accuracy": 96.61016949152543,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "normal_minus_embedding",
+    "mask": "layers1_16",
+    "split": "ordinary",
+    "n": 520,
+    "correct": 520,
+    "accuracy": 100.0,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "normal_minus_embedding",
+    "mask": "layers1_16",
+    "split": "repaired",
+    "n": 118,
+    "correct": 118,
+    "accuracy": 100.0,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "normal_minus_embedding",
+    "mask": "layers1_16",
+    "split": "semantic",
+    "n": 118,
+    "correct": 118,
+    "accuracy": 100.0,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "attention_plus_native_mlp",
+    "mask": "baseline",
+    "split": "ordinary",
+    "n": 520,
+    "correct": 512,
+    "accuracy": 98.46153846153847,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "attention_plus_native_mlp",
+    "mask": "baseline",
+    "split": "repaired",
+    "n": 118,
+    "correct": 109,
+    "accuracy": 92.37288135593221,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "attention_plus_native_mlp",
+    "mask": "baseline",
+    "split": "semantic",
+    "n": 118,
+    "correct": 95,
+    "accuracy": 80.50847457627118,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "attention_plus_native_mlp",
+    "mask": "layer16_only",
+    "split": "ordinary",
+    "n": 520,
+    "correct": 512,
+    "accuracy": 98.46153846153847,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "attention_plus_native_mlp",
+    "mask": "layer16_only",
+    "split": "repaired",
+    "n": 118,
+    "correct": 109,
+    "accuracy": 92.37288135593221,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "attention_plus_native_mlp",
+    "mask": "layer16_only",
+    "split": "semantic",
+    "n": 118,
+    "correct": 93,
+    "accuracy": 78.8135593220339,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "attention_plus_native_mlp",
+    "mask": "layers1_16",
+    "split": "ordinary",
+    "n": 520,
+    "correct": 504,
+    "accuracy": 96.92307692307692,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "attention_plus_native_mlp",
+    "mask": "layers1_16",
+    "split": "repaired",
+    "n": 118,
+    "correct": 116,
+    "accuracy": 98.30508474576271,
+    "epoch": 100
+  },
+  {
+    "language": "zh",
+    "read": "attention_plus_native_mlp",
+    "mask": "layers1_16",
+    "split": "semantic",
+    "n": 118,
+    "correct": 116,
+    "accuracy": 98.30508474576271,
+    "epoch": 100
+  }
+]

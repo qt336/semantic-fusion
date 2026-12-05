@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+\centering\revisioncolor\small
+\setlength{\tabcolsep}{4pt}
+\caption{Accuracy of the fixed Qwen3-8B layer-15 probe for the identity of $b$, in percent (correct/total).}
+\label{tab:qwen-layer15-probe}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+& & \multicolumn{2}{c}{Random pairs} & \multicolumn{2}{c}{Semantic pairs} \\
+\cmidrule(lr){3-4}\cmidrule(l){5-6}
+Language & Format & Unmasked & Masked & Unmasked & Masked \\
+\midrule
+English & Original & 99.7 (662/664) & 100.0 (664/664) & 55.7 (49/88) & 100.0 (88/88) \\
+        & Comma & 100.0 (664/664) & 100.0 (664/664) & 89.8 (79/88) & 100.0 (88/88) \\
+\midrule
+Chinese & Original & 97.6 (656/672) & 84.5 (568/672) & 50.0 (53/106) & 80.2 (85/106) \\
+        & Comma & 99.1 (666/672) & 95.7 (643/672) & 81.1 (86/106) & 96.2 (102/106) \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,51 @@
+{
+  "labels": 108,
+  "rows": [
+    {
+      "split": "random",
+      "condition": "baseline",
+      "correct": 862,
+      "total": 864,
+      "targets": 108
+    },
+    {
+      "split": "random",
+      "condition": "layers1_16",
+      "correct": 864,
+      "total": 864,
+      "targets": 108
+    },
+    {
+      "split": "previous",
+      "condition": "baseline",
+      "correct": 171,
+      "total": 207,
+      "targets": 25
+    },
+    {
+      "split": "previous",
+      "condition": "layers1_16",
+      "correct": 207,
+      "total": 207,
+      "targets": 25
+    },
+    {
+      "split": "idioms",
+      "condition": "baseline",
+      "correct": 49,
+      "total": 88,
+      "targets": 83
+    },
+    {
+      "split": "idioms",
+      "condition": "layers1_16",
+      "correct": 88,
+      "total": 88,
+      "targets": 83
+    }
+  ],
+  "matched_random_correct": 662,
+  "matched_random_n": 664,
+  "selected_epoch": 100,
+  "candidate_sha256": "c44f2da2ba89a656d314564ea51384bcec06fefb0c6c43fec653cbdac884d427"
+}

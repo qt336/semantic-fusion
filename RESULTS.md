@@ -29,9 +29,10 @@
 | 表 12–13：Hybrid | [保留的历史汇总](experiments/toy_hybrid/results.md)；[代码](experiments/toy_hybrid/) |
 | 图 4：Hybrid seed104 曲线 | [后续重训](experiments/hybrid_seed104_rerun/)；[来源核验](results/paper_evidence/hybrid_spike_evidence.json) |
 | 表 14：留出普通组合 | [代码与逐条结果](experiments/transformer_controls/) |
-| 表 15：线性探针 | [代码、拟合权重与结果](experiments/linear_probe/robustness/)；[汇总](experiments/linear_probe/robustness/robustness_summary.json) |
+| 表 15：减去外层 embedding 残差的线性探针 | [方法、代码和拟合权重](experiments/linear_probe/native_mlp/)；[原始预测](results/extended/toy/toy_linear_probe_20261107/attention_mlp_no_embedding/) |
 | 表 16：Qwen3-8B 语义输入前 16 层遮挡 | [对应输入与原始输出](experiments/qwen3_8b/early16_attention/)；[全结果包](experiments/qwen3_8b/) |
-| 表 18–19：新增 Transformer seed106–110 | [代码、数据和预测](experiments/transformer_seeds106_110/) |
+| 表 18：Qwen3-8B 层 15 线性探针及逗号对照 | [结果、预测与验证](experiments/qwen3_8b/comma_probe/) |
+| 表 19–20：新增 Transformer seed106–110 | [代码、数据和预测](experiments/transformer_seeds106_110/) |
 
 ## 本次离线核验
 

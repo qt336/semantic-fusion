@@ -1,0 +1,8 @@
+{
+  "seed": 20261125,
+  "source_sha256": "71e2d5aaaa50f0f9e9ae0e64163fdcdc3f97e3c7be0e93d70afbd918283c98f7",
+  "torch": "2.3.0+cu121",
+  "device": "NVIDIA GeForce RTX 4080",
+  "weights": "Qwen/Qwen3-8B (local snapshot supplied by --weights)",
+  "verified_masks": true
+}

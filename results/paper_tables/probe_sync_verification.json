@@ -1,0 +1,159 @@
+{
+  "qwen": {
+    "status": "passed",
+    "predictions_checked": 7676,
+    "paper_conditions": 16,
+    "token_alignment": "exactly one comma inserted; a/b IDs preserved",
+    "results": [
+      {
+        "language": "en",
+        "format": "plain",
+        "group": "random",
+        "masked": 0,
+        "correct": 662,
+        "n": 664
+      },
+      {
+        "language": "en",
+        "format": "plain",
+        "group": "random",
+        "masked": 1,
+        "correct": 664,
+        "n": 664
+      },
+      {
+        "language": "en",
+        "format": "plain",
+        "group": "idioms",
+        "masked": 0,
+        "correct": 49,
+        "n": 88
+      },
+      {
+        "language": "en",
+        "format": "plain",
+        "group": "idioms",
+        "masked": 1,
+        "correct": 88,
+        "n": 88
+      },
+      {
+        "language": "en",
+        "format": "comma",
+        "group": "random",
+        "masked": 0,
+        "correct": 664,
+        "n": 664
+      },
+      {
+        "language": "en",
+        "format": "comma",
+        "group": "random",
+        "masked": 1,
+        "correct": 664,
+        "n": 664
+      },
+      {
+        "language": "en",
+        "format": "comma",
+        "group": "idioms",
+        "masked": 0,
+        "correct": 79,
+        "n": 88
+      },
+      {
+        "language": "en",
+        "format": "comma",
+        "group": "idioms",
+        "masked": 1,
+        "correct": 88,
+        "n": 88
+      },
+      {
+        "language": "zh",
+        "format": "plain",
+        "group": "random",
+        "masked": 0,
+        "correct": 656,
+        "n": 672
+      },
+      {
+        "language": "zh",
+        "format": "plain",
+        "group": "random",
+        "masked": 1,
+        "correct": 568,
+        "n": 672
+      },
+      {
+        "language": "zh",
+        "format": "plain",
+        "group": "idioms",
+        "masked": 0,
+        "correct": 53,
+        "n": 106
+      },
+      {
+        "language": "zh",
+        "format": "plain",
+        "group": "idioms",
+        "masked": 1,
+        "correct": 85,
+        "n": 106
+      },
+      {
+        "language": "zh",
+        "format": "comma",
+        "group": "random",
+        "masked": 0,
+        "correct": 666,
+        "n": 672
+      },
+      {
+        "language": "zh",
+        "format": "comma",
+        "group": "random",
+        "masked": 1,
+        "correct": 643,
+        "n": 672
+      },
+      {
+        "language": "zh",
+        "format": "comma",
+        "group": "idioms",
+        "masked": 0,
+        "correct": 86,
+        "n": 106
+      },
+      {
+        "language": "zh",
+        "format": "comma",
+        "group": "idioms",
+        "masked": 1,
+        "correct": 102,
+        "n": 106
+      }
+    ]
+  },
+  "toy": {
+    "status": "passed",
+    "conditions_checked": 36,
+    "columns": [
+      "ordinary",
+      "operators",
+      "masked",
+      "heldout"
+    ],
+    "accuracy_pct": [
+      99.87411883182276,
+      41.13715277777778,
+      94.34027777777779,
+      100.0
+    ]
+  },
+  "paper_tables": 20,
+  "base_commit": "d5e344620ccdccf6d5651477d524b6a3228afb17",
+  "new_model_generations": false,
+  "new_training": false,
+  "scope": "Saved predictions, fixed split/token alignment, fitted-weight loading, table hashes and syntax; no GPU rerun."
+}
