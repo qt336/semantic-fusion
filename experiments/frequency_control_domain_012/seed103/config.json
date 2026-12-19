@@ -1,0 +1,28 @@
+{
+  "seed": 103,
+  "epochs": 1200,
+  "global_batch_size": 8190,
+  "microbatch_size": 2048,
+  "gradient_accumulation": true,
+  "steps_per_epoch": 50,
+  "total_updates": 60000,
+  "model": "4 layers, 8 heads, d_model 256, d_ff 1024, RoPE, pre-LayerNorm",
+  "vocab_size": 339,
+  "parameter_count": 3329363,
+  "precision": "bf16",
+  "learning_rate": 0.001,
+  "min_lr": 0.0001,
+  "warmup_updates": 500,
+  "weight_decay": 0.1,
+  "optimizer": "AdamW",
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "eps": 1e-08,
+  "eval_every": 5,
+  "gradient_clip": null,
+  "domain_loss_weight": 1.0,
+  "gpu_visible_device": "GPU-93bfa11c-ab26-7302-61ea-9043c3a47d15",
+  "inference_batch_size": 2048
+}

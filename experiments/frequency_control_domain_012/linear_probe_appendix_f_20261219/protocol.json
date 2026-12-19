@@ -1,0 +1,36 @@
+{
+  "source": "D:/paper_icml2027.pdf, Appendix F pp17-18",
+  "representation": "first complete block output at displayed b minus input embedding e_b",
+  "frozen_model": true,
+  "output_classes": 331,
+  "feature_dimension": 256,
+  "precision": "float32",
+  "standardization": "train only; population std floored at 1e-6",
+  "train_n": 21184,
+  "val_n": 2648,
+  "test_n": 2648,
+  "lr": 0.01,
+  "weight_decay_weights": 0.01,
+  "weight_decay_bias": 0.0,
+  "batch_size": 2048,
+  "epochs": 100,
+  "initialization": "zero weights and bias",
+  "selection": "earliest best ordinary validation accuracy, epoch1 and multiples5",
+  "mask": "first block all heads b<-a before softmax; same probe and scaler, no refitting",
+  "caveats": [
+    "Current checkpoints use domain-controlled arithmetic, unlike paper Appendix E models.",
+    "(9,10) and (15,20) excluded from probe training but NOT held out from Transformer training.",
+    "Original paper probe examples unavailable: regenerated samples match specified counts and constraints.",
+    "Paper does not specify numerical precision, data RNG, optimizer betas or std convention; FP32, RNG20261219, AdamW defaults and population std used."
+  ],
+  "device": "cpu",
+  "gpu_visible": null,
+  "model_seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "same_saved_probe_data_for_all_models": true
+}

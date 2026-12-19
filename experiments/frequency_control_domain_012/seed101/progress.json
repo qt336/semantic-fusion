@@ -1,0 +1,12 @@
+{
+  "seed": 101,
+  "epoch": 1199,
+  "optimizer_updates": 60000,
+  "total_updates": 60000,
+  "loss": 0.2355491953008442,
+  "lr": 0.0001,
+  "elapsed_seconds": 10853.443863973953,
+  "recent_seconds_per_update": 0.13626524212304503,
+  "peak_allocated_GB": 1.205972671508789,
+  "peak_reserved_GB": 1.5546875
+}

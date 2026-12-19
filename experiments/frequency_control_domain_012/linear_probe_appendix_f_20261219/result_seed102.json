@@ -1,0 +1,112 @@
+{
+  "seed": 102,
+  "checkpoint": "/home/qintian/qwen/21opB/frequency_control_domain_012_20261219/seed102/last.pt",
+  "checkpoint_sha256": "cf92010fdfebad6e9a09e7dde9b71ffcc6d4ca29bdb75aa555db7b93f0319e47",
+  "checkpoint_epoch": 1199,
+  "selected_probe_epoch": 1,
+  "validation_accuracy": 1.0,
+  "ordinary": {
+    "correct": 2647,
+    "n": 2648,
+    "accuracy": 0.9996223564954683
+  },
+  "pairs": {
+    "0,1": {
+      "baseline": {
+        "correct": 2560,
+        "first": 0,
+        "n": 2560,
+        "accuracy": 1.0
+      },
+      "masked": {
+        "correct": 2560,
+        "first": 0,
+        "n": 2560,
+        "accuracy": 1.0
+      },
+      "paired_changes": {
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0
+      }
+    },
+    "0,2": {
+      "baseline": {
+        "correct": 2560,
+        "first": 0,
+        "n": 2560,
+        "accuracy": 1.0
+      },
+      "masked": {
+        "correct": 2560,
+        "first": 0,
+        "n": 2560,
+        "accuracy": 1.0
+      },
+      "paired_changes": {
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0
+      }
+    },
+    "2,1": {
+      "baseline": {
+        "correct": 2560,
+        "first": 0,
+        "n": 2560,
+        "accuracy": 1.0
+      },
+      "masked": {
+        "correct": 2560,
+        "first": 0,
+        "n": 2560,
+        "accuracy": 1.0
+      },
+      "paired_changes": {
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0
+      }
+    },
+    "9,10": {
+      "baseline": {
+        "correct": 2560,
+        "first": 0,
+        "n": 2560,
+        "accuracy": 1.0
+      },
+      "masked": {
+        "correct": 2560,
+        "first": 0,
+        "n": 2560,
+        "accuracy": 1.0
+      },
+      "paired_changes": {
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0
+      }
+    },
+    "15,20": {
+      "baseline": {
+        "correct": 2560,
+        "first": 0,
+        "n": 2560,
+        "accuracy": 1.0
+      },
+      "masked": {
+        "correct": 2560,
+        "first": 0,
+        "n": 2560,
+        "accuracy": 1.0
+      },
+      "paired_changes": {
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0
+      }
+    }
+  },
+  "checks": {
+    "empty_mask_max_abs_error": 0.0,
+    "future_tokens_max_abs_error": 0.0,
+    "masked_attention_exactly_zero": true,
+    "all_transformer_weights_frozen": true
+  },
+  "elapsed_seconds": 11.894426569808275
+}

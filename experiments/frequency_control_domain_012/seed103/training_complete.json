@@ -1,0 +1,32 @@
+{
+  "epoch": 1199,
+  "updates": 60000,
+  "metrics": {
+    "epoch": 1199,
+    "optimizer_updates": 60000,
+    "elapsed_seconds": 8276.137775843032,
+    "qgen_acc": 0.987500011920929,
+    "qgen_len3_acc": 0.9980000257492065,
+    "qgen_len4_acc": 1.0,
+    "qgen_len5_acc": 0.9860000014305115,
+    "qgen_len6_acc": 0.9660000205039978,
+    "q01_acc": 0.967578113079071,
+    "q01_first": 0.02265625074505806,
+    "q01_other": 0.009765636175870895,
+    "q02_acc": 0.9742187261581421,
+    "q02_first": 0.01523437537252903,
+    "q02_other": 0.01054689846932888,
+    "q21_acc": 0.9546874761581421,
+    "q21_first": 0.03632812574505806,
+    "q21_other": 0.00898439809679985,
+    "arith_add_train": 1.0,
+    "arith_sub_train": 1.0,
+    "arith_sub1_train": 1.0,
+    "arith_add_held": 0.9998372197151184,
+    "arith_sub_held": 1.0,
+    "arith_sub1_held": 1.0,
+    "arith_pair01_held": 1.0,
+    "arith_pair02_held": 1.0,
+    "arith_pair21_held": 0.9998372197151184
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "seed": 102,
+  "source": "/home/qintian/qwen/21opB/mixed_retrieval_arithmetic_331/l4_seed101_102_old_seed50_config_6gpu_20260828/seed102/data_bundle.pt",
+  "train_rows": 405000,
+  "arithmetic_rows": 270000,
+  "retrieval_rows": 135000,
+  "domain_pair_matrix": [
+    [
+      30000,
+      30000,
+      30000
+    ],
+    [
+      30000,
+      30000,
+      30000
+    ],
+    [
+      30000,
+      30000,
+      30000
+    ]
+  ],
+  "domain_tokens": [
+    336,
+    337,
+    338
+  ],
+  "old_total_adjacent_counts": {
+    "01": 90002,
+    "02": 90270,
+    "21": 90269
+  },
+  "new_total_adjacent_counts": {
+    "01": 90002,
+    "02": 90270,
+    "21": 90269
+  },
+  "retrieval_forbidden_counts": {
+    "01": 0,
+    "02": 0,
+    "21": 0
+  },
+  "numeric_token_counts_identical": true,
+  "operands_and_results_identical": true,
+  "retrieval_train_and_test_unchanged": true,
+  "arithmetic_format": "BOS domain left pair_first pair_second right result EOS",
+  "pair_assignment": "randomized with exact domain-pair and boundary-count constraints",
+  "comparison_limit": "Added domain token, vocabulary size, and arithmetic positions differ from original baseline.",
+  "old_nonpad_tokens": 3355712,
+  "new_nonpad_tokens": 3625712,
+  "old_valid_adjacent_positions": 2950712,
+  "new_valid_adjacent_positions": 3220712,
+  "pair_frequency_per_example_identical": true,
+  "pair_frequency_per_adjacent_position_identical": false,
+  "adjacent_position_rate_new_to_old_ratio": 0.9161676051755016,
+  "old_bigram_rates": {
+    "01": 0.030501790754231522,
+    "02": 0.030592616290576646,
+    "21": 0.030592277389321628
+  },
+  "new_bigram_rates": {
+    "01": 0.027944752588868547,
+    "02": 0.02802796400299064,
+    "21": 0.02802765351263944
+  }
+}

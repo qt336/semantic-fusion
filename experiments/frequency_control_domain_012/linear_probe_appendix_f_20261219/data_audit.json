@@ -1,0 +1,39 @@
+{
+  "seed": 20261219,
+  "train": 21184,
+  "validation": 2648,
+  "ordinary_test": 2648,
+  "all_331_classes_balanced": true,
+  "causal_prefixes_disjoint": true,
+  "pair_test_n": 2560,
+  "pair_lengths": {
+    "3": 256,
+    "4": 768,
+    "5": 768,
+    "6": 768
+  },
+  "shared_contexts_and_positions_across_pairs": true,
+  "probe_excluded_pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      15,
+      20
+    ]
+  ],
+  "ordinary_controls_not_held_out_from_transformer_training": true
+}

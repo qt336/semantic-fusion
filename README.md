@@ -1,5 +1,7 @@
 # Semantic Fusion
 
+[高频对子与运算语义解耦：五个 seed 最终结果、完整曲线与线性探针](experiments/frequency_control_domain_012/)
+
 [Transformer 深度与宽度实验：逐 seed 成绩、训练曲线和线性探针](results/extended/toy/transformer_depth_width/)
 
 《Semantic Fusion and Subspace Separation in Language Models: A Hypothesis and Its Predictions》的训练代码、评估数据与实验结果，论文表格与探针实验已同步至 2026-12-01 修订稿。实验考察语义组合对成分检索的影响，以及注意力干预、循环计算和混合架构如何改变检索表现。

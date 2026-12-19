@@ -1,0 +1,71 @@
+{
+  "exported_at": "2026-12-19T20:07:44.720771",
+  "source_experiment": "frequency_control_domain_012_20261219",
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "probe_seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "checkpoint_and_data_checks": [
+    {
+      "seed": 101,
+      "model_tensor_export_exact": true,
+      "data_tensor_export_exact": true,
+      "original_checkpoint_sha256": "10e37750d06283597cee13a6a12923b32d52018e35272b0ac348fef85344dca4",
+      "exported_checkpoint_sha256": "dfa9c88410a7012fdf218967cda963e8a8b375d1b53bd30a2a25209b5918d23c"
+    },
+    {
+      "seed": 102,
+      "model_tensor_export_exact": true,
+      "data_tensor_export_exact": true,
+      "original_checkpoint_sha256": "cf92010fdfebad6e9a09e7dde9b71ffcc6d4ca29bdb75aa555db7b93f0319e47",
+      "exported_checkpoint_sha256": "ff6995d13ed3762955116316615848f3c92b7a5d8bb3d27d16f834655daa7e99"
+    },
+    {
+      "seed": 103,
+      "model_tensor_export_exact": true,
+      "data_tensor_export_exact": true,
+      "original_checkpoint_sha256": "7dd9fd5b817e62fbb2061d199588cd697aa510a09c71d316dde6dd7aeec6a1f2",
+      "exported_checkpoint_sha256": "437da64b46dacc293b93ba5f287016c5de73f031fb7e5910b7a14e0b36c3f757"
+    },
+    {
+      "seed": 104,
+      "model_tensor_export_exact": true,
+      "data_tensor_export_exact": true,
+      "original_checkpoint_sha256": "24bbed64b5799dd44d6eccc8f13bed619a9f6af0c4c7b421f860321f347e66f4",
+      "exported_checkpoint_sha256": "21bdfff343465091e86312e86bdd658c3542b7eaecf0a4cd9475b962eb40f9a6"
+    },
+    {
+      "seed": 105,
+      "model_tensor_export_exact": true,
+      "data_tensor_export_exact": true,
+      "original_checkpoint_sha256": "55ab976d15b8146c6c922b10697a20bdb5af848360e1ed6268dc1d78e9ddd191",
+      "exported_checkpoint_sha256": "2aa7ee7e8df75d42ede03f43e2eefc3b97a1e65d7ab9ec3173df5f83a64b24c2"
+    }
+  ],
+  "included": "All recorded metrics, full evaluation histories, compressed training logs, plots, audits, code, and per-example probe predictions and labels.",
+  "excluded": [
+    "Optimizer and scheduler states (retained on server; model tensors exported exactly)",
+    "Duplicate transfer tar",
+    "PID files and machine-specific queue status/scripts",
+    "User-supplied paper PDF"
+  ],
+  "original_probe_samples": "This run regenerated samples from PDF constraints; original repository probe samples were identified during publication and were not used in this run.",
+  "publication_mode": "results_only",
+  "deferred_large_artifacts": [
+    "Five final model checkpoints",
+    "Five complete training/evaluation tensor bundles",
+    "Probe weights and full probe inputs"
+  ],
+  "checkpoint_and_data_checks_note": "Checks describe exact artifacts retained on the server; their inclusion is deferred.",
+  "probe_extension": "Seeds104-105 fitted on the identical saved probe inputs; original three-seed summaries retained separately."
+}

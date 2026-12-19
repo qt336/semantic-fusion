@@ -1,0 +1,112 @@
+{
+  "seed": 105,
+  "checkpoint": "/home/qintian/qwen/21opB/frequency_control_domain_012_20261219/seed105/last.pt",
+  "checkpoint_sha256": "55ab976d15b8146c6c922b10697a20bdb5af848360e1ed6268dc1d78e9ddd191",
+  "checkpoint_epoch": 1199,
+  "selected_probe_epoch": 5,
+  "validation_accuracy": 1.0,
+  "ordinary": {
+    "correct": 2647,
+    "n": 2648,
+    "accuracy": 0.9996223564954683
+  },
+  "pairs": {
+    "0,1": {
+      "baseline": {
+        "correct": 2541,
+        "first": 19,
+        "n": 2560,
+        "accuracy": 0.9925781488418579
+      },
+      "masked": {
+        "correct": 2560,
+        "first": 0,
+        "n": 2560,
+        "accuracy": 1.0
+      },
+      "paired_changes": {
+        "wrong_to_correct": 19,
+        "correct_to_wrong": 0
+      }
+    },
+    "0,2": {
+      "baseline": {
+        "correct": 2560,
+        "first": 0,
+        "n": 2560,
+        "accuracy": 1.0
+      },
+      "masked": {
+        "correct": 2560,
+        "first": 0,
+        "n": 2560,
+        "accuracy": 1.0
+      },
+      "paired_changes": {
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0
+      }
+    },
+    "2,1": {
+      "baseline": {
+        "correct": 2560,
+        "first": 0,
+        "n": 2560,
+        "accuracy": 1.0
+      },
+      "masked": {
+        "correct": 2560,
+        "first": 0,
+        "n": 2560,
+        "accuracy": 1.0
+      },
+      "paired_changes": {
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0
+      }
+    },
+    "9,10": {
+      "baseline": {
+        "correct": 2560,
+        "first": 0,
+        "n": 2560,
+        "accuracy": 1.0
+      },
+      "masked": {
+        "correct": 2560,
+        "first": 0,
+        "n": 2560,
+        "accuracy": 1.0
+      },
+      "paired_changes": {
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0
+      }
+    },
+    "15,20": {
+      "baseline": {
+        "correct": 2559,
+        "first": 0,
+        "n": 2560,
+        "accuracy": 0.9996093511581421
+      },
+      "masked": {
+        "correct": 2559,
+        "first": 0,
+        "n": 2560,
+        "accuracy": 0.9996093511581421
+      },
+      "paired_changes": {
+        "wrong_to_correct": 0,
+        "correct_to_wrong": 0
+      }
+    }
+  },
+  "checks": {
+    "empty_mask_max_abs_error": 0.0,
+    "future_tokens_max_abs_error": 0.0,
+    "masked_attention_exactly_zero": true,
+    "all_transformer_weights_frozen": true
+  },
+  "elapsed_seconds": 12.780327967135236
+}
