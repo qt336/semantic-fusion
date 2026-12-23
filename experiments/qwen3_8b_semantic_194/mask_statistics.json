@@ -1,0 +1,107 @@
+{
+  "en": {
+    "n": 1760,
+    "correct_plain": 1197,
+    "correct_early16": 1561,
+    "plain_pct": 68.01136363636364,
+    "early16_pct": 88.69318181818181,
+    "delta_pp": 20.681818181818183,
+    "wrong_to_right": 425,
+    "right_to_wrong": 61,
+    "both_correct": 1136,
+    "both_wrong": 138,
+    "before": {
+      "B": 1197,
+      "A": 546,
+      "Q": 16,
+      "Other": 1
+    },
+    "after": {
+      "B": 1561,
+      "Q": 1,
+      "A": 198
+    },
+    "wrong_a_to_correct": 411,
+    "strict_before": 1197,
+    "strict_after": 1561,
+    "pairs_up_same_down": [
+      57,
+      24,
+      7
+    ],
+    "pair_bootstrap95_pp": [
+      14.147727272727273,
+      27.443181818181817
+    ]
+  },
+  "zh": {
+    "n": 2120,
+    "correct_plain": 323,
+    "correct_early16": 1604,
+    "plain_pct": 15.235849056603774,
+    "early16_pct": 75.66037735849056,
+    "delta_pp": 60.424528301886795,
+    "wrong_to_right": 1295,
+    "right_to_wrong": 14,
+    "both_correct": 309,
+    "both_wrong": 502,
+    "before": {
+      "A": 1442,
+      "Q": 352,
+      "B": 323,
+      "Other": 3
+    },
+    "after": {
+      "B": 1604,
+      "A": 443,
+      "Q": 73
+    },
+    "wrong_a_to_correct": 1018,
+    "strict_before": 321,
+    "strict_after": 1602,
+    "pairs_up_same_down": [
+      101,
+      2,
+      3
+    ],
+    "pair_bootstrap95_pp": [
+      54.4811320754717,
+      66.17924528301887
+    ]
+  },
+  "all": {
+    "n": 3880,
+    "correct_plain": 1520,
+    "correct_early16": 3165,
+    "plain_pct": 39.175257731958766,
+    "early16_pct": 81.5721649484536,
+    "delta_pp": 42.396907216494846,
+    "wrong_to_right": 1720,
+    "right_to_wrong": 75,
+    "both_correct": 1445,
+    "both_wrong": 640,
+    "before": {
+      "B": 1520,
+      "A": 1988,
+      "Q": 368,
+      "Other": 4
+    },
+    "after": {
+      "B": 3165,
+      "Q": 74,
+      "A": 641
+    },
+    "wrong_a_to_correct": 1429,
+    "strict_before": 1518,
+    "strict_after": 3163,
+    "pairs_up_same_down": [
+      158,
+      26,
+      10
+    ],
+    "pair_bootstrap95_pp": [
+      37.19072164948454,
+      47.628865979381445
+    ]
+  }
+}

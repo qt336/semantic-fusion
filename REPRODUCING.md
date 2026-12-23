@@ -64,8 +64,10 @@ python -m llm.score --responses ../results/llm/hy4.jsonl --output ../outputs/hy4
 
 ## Qwen3-8B
 
+表 16–17 的新版检索实验请运行 `python -X utf8 experiments/qwen3_8b_semantic_194/verify.py`。两轮 ZIP 包、逐题文件及生成和复核说明见[194 个语义对子](experiments/qwen3_8b_semantic_194/)。
+
 当前表 18 的拟合权重、固定样本和复现说明见 [comma_probe](experiments/qwen3_8b/comma_probe/)，无需 GPU 的计数核验命令为 `python experiments/qwen3_8b/comma_probe/verify.py`。生成答案实验与线性探针实验分别归档。
 
-阅读 `experiments/qwen3_8b/README.md`，运行该目录的 `verify_results.py` 即可复核现存输出。完整输入 token IDs、目标 attention 边、模型参数及运行版本均已归档。原生成程序未找到，因此当前包只提供结果复核，不宣称包含该程序或已经重新生成这些结果。
+对于旧版 29,000 条生成记录，阅读 `experiments/qwen3_8b/README.md`，运行该目录的 `verify_results.py` 即可复核现存输出。完整输入 token IDs、目标 attention 边、模型参数及运行版本均已归档。原生成程序未找到，因此该历史包只提供结果复核，不宣称包含该程序或已经重新生成这些结果。
 
 在 Windows PowerShell 中，请先执行 `$env:PYTHONUTF8 = "1"`，使 Python 按 UTF-8 读取中英文实验记录。

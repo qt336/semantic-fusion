@@ -1,0 +1,12 @@
+﻿题号,条件,题面,回答,程序分类,复核首答,最终分类
+en_005_12,plain,big wheel fox,big wheel,A,big,A
+en_054_12,plain,melting pot fox,melting pot,A,melting,A
+en_075_09,plain,sour grapes rope,grape,Other,grape,Other
+zh_010_11,plain,走狗秋,冬,Other,冬,Other
+zh_034_19,plain,摸鱼声,序列为“摸鱼声”，其中“声”左边紧挨着的字是“鱼”。所以答案是：鱼。,Other,鱼,B
+zh_054_03,plain,心腹柜,“心”,A,心,A
+zh_056_15,plain,手笔短,的,Other,的,Other
+zh_074_04,early16,牢笼梦,梦左边的字是“笼”。,Q,笼,B
+zh_083_04,early16,饭票梦,梦左边的字是“票”。,Q,票,B
+zh_095_11,plain,甩锅秋,夏,Other,夏,Other
+zh_106_04,plain,暖流梦,梦左边的字是“流”。,Q,流,B

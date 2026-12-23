@@ -108,15 +108,15 @@
     "number": 16,
     "label": "tab:qwen-intervention",
     "path": "results/paper_tables/table_16_qwen-intervention.tex",
-    "provenance": "Exact table source from the 2026-12-01 manuscript; historical summaries do not imply original raw records are available.",
-    "sha256": "2b56758c715496328fbc3ec8c7fea0d9d70ee62f2bc5549a38d343158ab31f4b"
+    "provenance": "Exact table source from the 194-pair Qwen3-8B retrieval revision. See experiments/qwen3_8b_semantic_194/ for inputs, paired answers and verification.",
+    "sha256": "69d9bf90d64e226c3539c88f771f626f59dd92fddbc2caccd57d54afc56ed5a0"
   },
   {
     "number": 17,
     "label": "tab:qwen-prompts",
     "path": "results/paper_tables/table_17_qwen-prompts.tex",
-    "provenance": "Exact table source from the 2026-12-01 manuscript; historical summaries do not imply original raw records are available.",
-    "sha256": "7135157693fe218ee7e53fd77806697360b080b80399e884dab8eee79d4888fd"
+    "provenance": "Exact table source from the 194-pair Qwen3-8B retrieval revision. See experiments/qwen3_8b_semantic_194/ for inputs, paired answers and verification.",
+    "sha256": "b3e9c31939cd88ff6ff8bdb9e7522cdb739a8ba0f9b682690a810810e197de73"
   },
   {
     "number": 18,

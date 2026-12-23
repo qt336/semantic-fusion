@@ -1,0 +1,104 @@
+{
+  "en": {
+    "n": 1760,
+    "pairs": 88,
+    "plain": [
+      1197,
+      546,
+      16,
+      1
+    ],
+    "comma": [
+      1758,
+      2,
+      0,
+      0
+    ],
+    "plain_pct": 68.01136363636364,
+    "comma_pct": 99.88636363636364,
+    "delta_pp": 31.875,
+    "improved": 562,
+    "worse": 1,
+    "both_correct": 1196,
+    "both_wrong": 1,
+    "pairs_improved": 66,
+    "pairs_same": 21,
+    "pairs_worse": 1,
+    "exact_plain": 1197,
+    "exact_comma": 1758,
+    "wrong_a_to_correct": 546,
+    "paired_bootstrap_95_pp": [
+      25.227272727272727,
+      38.80681818181818
+    ],
+    "macro_delta_pp": 31.875000000000004
+  },
+  "zh": {
+    "n": 2120,
+    "pairs": 106,
+    "plain": [
+      323,
+      1442,
+      352,
+      3
+    ],
+    "comma": [
+      1737,
+      161,
+      221,
+      1
+    ],
+    "plain_pct": 15.235849056603774,
+    "comma_pct": 81.93396226415095,
+    "delta_pp": 66.69811320754717,
+    "improved": 1426,
+    "worse": 12,
+    "both_correct": 311,
+    "both_wrong": 371,
+    "pairs_improved": 104,
+    "pairs_same": 1,
+    "pairs_worse": 1,
+    "exact_plain": 321,
+    "exact_comma": 1719,
+    "wrong_a_to_correct": 1163,
+    "paired_bootstrap_95_pp": [
+      61.46226415094339,
+      71.88679245283018
+    ],
+    "macro_delta_pp": 66.69811320754717
+  },
+  "all": {
+    "n": 3880,
+    "pairs": 194,
+    "plain": [
+      1520,
+      1988,
+      368,
+      4
+    ],
+    "comma": [
+      3495,
+      163,
+      221,
+      1
+    ],
+    "plain_pct": 39.175257731958766,
+    "comma_pct": 90.07731958762886,
+    "delta_pp": 50.902061855670105,
+    "improved": 1988,
+    "worse": 13,
+    "both_correct": 1507,
+    "both_wrong": 372,
+    "pairs_improved": 170,
+    "pairs_same": 22,
+    "pairs_worse": 2,
+    "exact_plain": 1518,
+    "exact_comma": 3477,
+    "wrong_a_to_correct": 1709,
+    "paired_bootstrap_95_pp": [
+      46.004510309278345,
+      55.72164948453609
+    ],
+    "macro_delta_pp": 50.9020618556701
+  }
+}
