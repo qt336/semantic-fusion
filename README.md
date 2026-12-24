@@ -8,6 +8,8 @@
 
 ## 从哪里开始
 
+- [四成分检索实验](experiments/four_constituents/) 收录 Qwen3-8B 的中英文逐题作答、位置对照、逗号与注意力干预，以及 15 个 Toy Model 检查点的复测结果和复算代码。
+
 - [Qwen3-8B 新版检索结果与完整数据](experiments/qwen3_8b_semantic_194/) 使用 3,880 道配对题，涵盖原句、前 16 层遮挡和加逗号三种条件。
 
 - [扩展实验结果与逐题下载](results/extended/) 中的[中英文成绩表](results/extended/#中英文结果速查)默认仅计入明确报零且无思考块的回答。GPT‑5 minimal、DeepSeek V4 Pro 、DeepSeek V4.1 Flash 1017、Qwen3.7 Flash 和 Qwen3.8 Max-0902 原测试按历史口径单列。另列 DeepSeek 两组开启思考的 `high` 对照成绩。该目录也收录分词核验及 toy model 补充结果。

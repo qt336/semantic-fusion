@@ -1,0 +1,13 @@
+﻿lang,cond,subset,n,s_a,c_a,s_d,c_d
+en,R,all,1440,474,111,48,33
+en,R,both_wrong,89,75,62,14,24
+en,R,both_p1p2,86,72,62,14,24
+en,Swap,all,1440,474,132,48,16
+en,Swap,both_wrong,103,88,86,14,12
+en,Swap,both_p1p2,97,83,85,14,12
+zh,R,all,2120,812,216,242,170
+zh,R,both_wrong,405,207,151,124,143
+zh,R,both_p1p2,267,158,129,109,138
+zh,Swap,all,2120,812,216,242,230
+zh,Swap,both_wrong,475,295,162,99,180
+zh,Swap,both_p1p2,319,237,151,82,168
