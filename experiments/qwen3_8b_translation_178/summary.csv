@@ -1,0 +1,7 @@
+comparison,lang,n,block_changed,block_pct,control_changed,control_pct,difference_pp,block_only,control_only,both,neither
+exact,en,72,63,87.50,18,25.00,62.50,45,0,18,9
+exact,zh,106,102,96.23,42,39.62,56.60,62,2,40,2
+exact,all,178,165,92.70,60,33.71,58.99,107,2,58,11
+normalized,en,72,63,87.50,18,25.00,62.50,45,0,18,9
+normalized,zh,106,99,93.40,36,33.96,59.43,66,3,33,4
+normalized,all,178,162,91.01,54,30.34,60.67,111,3,51,13

@@ -8,6 +8,8 @@
 
 ## 从哪里开始
 
+- [Qwen3-8B 翻译回答变化率](experiments/qwen3_8b_translation_178/) 收录 178 个词对的原始提示、三组回答和复核脚本。相对未遮挡回答，遮挡词对时有 165 题文字发生变化，换行符对照下有 60 题发生变化。
+
 - [四成分检索实验](experiments/four_constituents/) 收录 Qwen3-8B 的中英文逐题作答、位置对照、逗号与注意力干预，以及 15 个 Toy Model 检查点的复测结果和复算代码。
 
 - [Qwen3-8B 新版检索结果与完整数据](experiments/qwen3_8b_semantic_194/) 使用 3,880 道配对题，涵盖原句、前 16 层遮挡和加逗号三种条件。

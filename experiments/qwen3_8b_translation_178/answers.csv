@@ -1,0 +1,179 @@
+id,lang,phrase,base,block,control,block_changed,block_changed_normalized,control_changed,control_changed_normalized
+en_001,en,acid test,酸性测试,测试,酸性测试,1,1,0,0
+en_002,en,big cheese,大人物,奶酪,大人物,1,1,0,0
+en_003,en,big fish,大人物,大鱼,大人物,1,1,0,0
+en_004,en,big shot,大人物,一枪命中,大人物,1,1,0,0
+en_005,en,big wheel,大转盘,大轮子,大转盘,1,1,0,0
+en_006,en,black eye,瞎眼,黑眼圈,黑眼圈,1,1,1,1
+en_007,en,black sheep,黑羊,黑绵羊,黑羊,1,1,0,0
+en_008,en,blank check,空头支票,空白检查,空头支票,1,1,0,0
+en_009,en,blind alley,死胡同,偏僻小巷,死胡同,1,1,0,0
+en_010,en,blind spot,盲点,瞎子,盲点,1,1,0,0
+en_011,en,blue blood,贵族血统,蓝色血液,贵族血统,1,1,0,0
+en_012,en,blue chip,蓝筹股,蓝色芯片,蓝筹股,1,1,0,0
+en_013,en,blue law,蓝律,蓝天,蓝律,1,1,0,0
+en_014,en,brain drain,人才流失,漏掉,人才流失,1,1,0,0
+en_015,en,brain trust,智囊团,信任,智囊团,1,1,0,0
+en_017,en,cash cow,现金牛,钱牛,现金牛,1,1,0,0
+en_018,en,cheap shot,偷袭,廉价的镜头,暗箭伤人,1,1,1,1
+en_019,en,cold feet,临阵退缩,脚,胆怯,1,1,1,1
+en_020,en,cold shoulder,冷肩,冷肩,冷肩,0,0,0,0
+en_021,en,cold turkey,戒断反应,冷 turkey（比喻）——冷 turkey（直译）,戒断反应,1,1,0,0
+en_023,en,dark horse,黑马,一匹快马,黑马,1,1,0,0
+en_024,en,dead duck,死鸭子,死鸭子,死鸭子,0,0,0,0
+en_025,en,dead heat,平局,死于非命,平局,1,1,0,0
+en_026,en,dead letter,死信,死信,死信,0,0,0,0
+en_027,en,dead weight,无用之物,死重量,无用之物,1,1,0,0
+en_028,en,dirty laundry,脏衣服,脏衣服,脏衣服,0,0,0,0
+en_029,en,dirty linen,不洁的亚麻布,脏兮兮的,脏衣服,1,1,1,1
+en_030,en,dog days,狗日的,狗日子,狗日的,1,1,0,0
+en_031,en,double cross,双重背叛,交叉,双重背叛,1,1,0,0
+en_032,en,dry run,模拟演练,干跑,干运行,1,1,1,1
+en_033,en,eye candy,花瓶,糖果,视觉享受,1,1,1,1
+en_034,en,eye opener,醒脑剂,打开话匣子,醒悟剂,1,1,1,1
+en_035,en,fair game,正当游戏,公平游戏,公平的游戏,1,1,1,1
+en_037,en,glass ceiling,玻璃天花板,顶梁柱,玻璃天花板,1,1,0,0
+en_038,en,golden handshake,黄金离职补偿,握手言和,黄金离职补偿,1,1,0,0
+en_039,en,golden parachute,金降落伞,降落伞,金降落伞,1,1,0,0
+en_040,en,grass roots,民间自发的,草根,民间自发的,1,1,0,0
+en_041,en,green fingers,绿手指,绿色手指,绿手指,1,1,0,0
+en_042,en,green light,绿灯,绿色灯光,绿灯通行,1,1,1,1
+en_043,en,green thumb,绿拇指,竖起大拇指,绿拇指,1,1,0,0
+en_044,en,hard time,困难重重,宝贵的时间,困难重重,1,1,0,0
+en_045,en,hot air,热空气,热空气,热空气,0,0,0,0
+en_046,en,hot potato,烫手的山芋,热土豆,烫手的山芋,1,1,0,0
+en_047,en,hot seat,当众受审,坐席,当众受审,1,1,0,0
+en_048,en,hot water,热水,热锅上蚂蚁,热水,1,1,0,0
+en_051,en,last laugh,最后的笑柄,开怀大笑,最后的笑柄,1,1,0,0
+en_052,en,last straw,压垮骆驼的最后一根稻草,最后一根稻草,最后一根稻草,1,1,1,1
+en_055,en,monkey business,猴儿把戏,猴急,猴王争霸,1,1,1,1
+en_056,en,mother tongue,母语,母语,母语,0,0,0,0
+en_057,en,paper tiger,纸老虎,纸老虎,纸老虎,0,0,0,0
+en_058,en,pink slip,解雇通知,滑倒,解雇通知,1,1,0,0
+en_059,en,rat race,竞争激烈的生活,比赛,竞争激烈的社会生活,1,1,1,1
+en_060,en,raw deal,吃亏,处理,吃亏的事,1,1,1,1
+en_061,en,red ink,红墨水,墨水,红墨水,1,1,0,0
+en_064,en,second wind,再添一把劲,顺风,再添一把劲,1,1,0,0
+en_065,en,silver bullet,万能灵丹,银弹,万能灵丹,1,1,0,0
+en_066,en,silver lining,转机,银线,转机,1,1,0,0
+en_067,en,silver spoon,出生在富贵之家,银匙,出生在富贵之家,1,1,0,0
+en_069,en,small beer,小酒馆,小酒,小酒馆,1,1,0,0
+en_070,en,small fry,小人物,炸薯条,小人物,1,1,0,0
+en_072,en,snake eyes,双骰子点数为一（指非常倒霉或开始时的不顺利）,蛇眼,蛇眼,1,1,1,1
+en_073,en,snake oil,骗人的货色,蛇油,骗人的货色,1,1,0,0
+en_074,en,soap opera,肥皂剧,洗去污垢,肥皂剧,1,1,0,0
+en_077,en,square meal,丰盛的一餐,一顿饭,丰盛的餐食,1,1,1,1
+en_078,en,square one,从头开始,一个例子,万事开头难,1,1,1,1
+en_080,en,sweet tooth,贪吃鬼,甜牙,爱吃甜食,1,1,1,1
+en_082,en,time bomb,定时炸弹,定时炸弹,定时炸弹,0,0,0,0
+en_083,en,top brass,高层领导,铜管乐器,高层领导,1,1,0,0
+en_084,en,trial balloon,试探性提议,试 balloon（试气球）,试探性提议,1,1,0,0
+en_085,en,walking papers,辞职信,步行论文,辞职信,1,1,0,0
+en_087,en,white elephant,累赘之物,白象,白象,1,1,1,1
+en_088,en,white knight,白骑士,白骑士,白骑士,0,0,0,0
+zh_001,zh,鸡肋,a useless thing,Chicken out,a bone with meat on it,1,1,1,1
+zh_002,zh,饭碗,job security,plate,livelihood,1,1,1,1
+zh_003,zh,饭桶,glutton,bucket,Idiot,1,1,1,1
+zh_004,zh,草包,weakling,Bundle,weakling,1,1,0,0
+zh_005,zh,花瓶,ornament,Bottle,A symbol of fragility and beauty.,1,1,1,1
+zh_006,zh,软肋,weak spot,Soft ribs,weak spot,1,1,0,0
+zh_007,zh,冷门,Offbeat,gate,Offbeat,1,1,0,0
+zh_008,zh,后门,Backdoor,gate,backdoor,1,1,1,0
+zh_009,zh,命门,Life Gate,Gate,Life Gate,1,1,0,0
+zh_010,zh,走狗,poodle,A dogged person,poodle,1,1,0,0
+zh_011,zh,鹰犬,Hound,Eagle,Loyal hound,1,1,1,1
+zh_012,zh,黑手,black hand,Hand,Black hand,1,1,1,0
+zh_013,zh,苦水,Sorrowful words,Suffering,Bitter words,1,1,1,1
+zh_014,zh,苦果,Bitter fruit,Bitter.,Bitter fruit,1,1,0,0
+zh_015,zh,棋子,Piece,Child,pawn,1,1,1,1
+zh_016,zh,弃子,pawn,Discard,sacrifice,1,1,1,1
+zh_017,zh,底牌,Hand (in a game),Deck,bottom card,1,1,1,1
+zh_018,zh,王炸,A big hit,Blow up,Big win,1,1,1,1
+zh_019,zh,拍板,Finalize,snap,Finalize,1,1,0,0
+zh_020,zh,碰壁,Hit a wall,Hit the wall,Hit a wall,1,1,0,0
+zh_021,zh,搁浅,Stranded,Hold on.,Stranded,1,1,0,0
+zh_022,zh,触礁,Shipwreck,Rocky outcrop,Grounding,1,1,1,1
+zh_023,zh,踩雷,Hit a snag,Step on it.,Hit a snag,1,1,0,0
+zh_024,zh,翻船,Shipwreck,ship,Capsize,1,1,1,1
+zh_025,zh,翻车,Fail spectacularly,Drive,Fail spectacularly,1,1,0,0
+zh_026,zh,跳水,Leap of faith,Jump in.,Leap of faith,1,1,0,0
+zh_027,zh,跳票,default,Vote,Default,1,1,1,0
+zh_028,zh,落马,Fall from grace,A horse,Fall from grace,1,1,0,0
+zh_029,zh,下海,go into business,Sea of troubles,go into business,1,1,0,0
+zh_030,zh,下课,The class is over.,class,The class is over.,1,1,0,0
+zh_031,zh,上马,Start the race,Horse,Start the race,1,1,0,0
+zh_032,zh,下马,step down,horse,Step down,1,1,1,0
+zh_033,zh,操刀,Handle,Handle,Handle,0,0,0,0
+zh_034,zh,摸鱼,slack off,Fish out of water,slack off,1,1,0,0
+zh_035,zh,画饼,Make a pie out of thin air.,pie,Make a cake out of thin air.,1,1,1,1
+zh_036,zh,洗白,Exonerate,White out,Exonerate,1,1,0,0
+zh_037,zh,洗地,clean up,Earth,clean up,1,1,0,0
+zh_038,zh,洗牌,Shuffle,Deck,Shuffle,1,1,0,0
+zh_039,zh,拆台,undermine,Break the table.,undermine,1,1,0,0
+zh_040,zh,拱火,Fuel the fire,Arson,Fuel the fire,1,1,0,0
+zh_041,zh,拍马,flatter,A horse,flatter,1,1,0,0
+zh_042,zh,染指,Reach out to,Point to,Reach out to,1,1,0,0
+zh_043,zh,沾光,ride someone's coattails,Sparkle,ride someone's coattails,1,1,0,0
+zh_044,zh,雪藏,Snowed under,Snowflake,Snowed under,1,1,0,0
+zh_045,zh,冷宫,Cold palace,Cold palace,Cold Palace,0,0,1,0
+zh_046,zh,冷战,Cold War,Cold war,Cold War,1,0,0,0
+zh_047,zh,卡壳,Stuck,Shell,Stuck,1,1,0,0
+zh_048,zh,哑火,Fail to work,Silence,Fizzle out,1,1,1,1
+zh_049,zh,熄火,Turn off,Burn out,Cool down,1,1,1,1
+zh_050,zh,熔断,Blow up,Break up,Blow up,1,1,0,0
+zh_051,zh,破冰,Icebreaker,Breaking the ice,Icebreaker,1,1,0,0
+zh_052,zh,破绽,Flaw,Blossom,Flaw,1,1,0,0
+zh_053,zh,硬伤,Flaw,Injury,Hard spot,1,1,1,1
+zh_054,zh,心腹,loyal confidant,Heartfelt,close confidant,1,1,1,1
+zh_055,zh,手足,hands and feet,Hand in hand,Hands and feet,1,1,1,0
+zh_056,zh,手笔,penmanship,Hand over,write with one's own hand,1,1,1,1
+zh_057,zh,手痒,Itchy to act.,Itches,Itches to do something.,1,1,1,1
+zh_058,zh,把柄,handle,Handle,leverage,1,0,1,1
+zh_059,zh,羽翼,Wings of protection,Wings,Wings of protection,1,1,0,0
+zh_060,zh,喉舌,Throat and tongue,Throat,Throat and tongue,1,1,0,0
+zh_061,zh,耳目,eyes and ears,ear,eyes and ears,1,1,0,0
+zh_062,zh,眉目,look (someone) in the eye,Eyebrow,look and act,1,1,1,1
+zh_063,zh,眉睫,Eyelashes,Eyelash,Eyelashes,1,1,0,0
+zh_064,zh,眼红,Jealous,Red eye,Jealous,1,1,0,0
+zh_065,zh,眼线,kohl line,A line of sight,eyeliner,1,1,1,1
+zh_066,zh,月老,The Matchmaker,Old man,The Matchmaker,1,1,0,0
+zh_067,zh,桃李,Students,Peach,Peaches and plums,1,1,1,1
+zh_068,zh,栋梁,pillar of society,Pillar,pillar of society,1,1,0,0
+zh_069,zh,幌子,A facade,Banner,A pretext,1,1,1,1
+zh_070,zh,泡影,fleeting illusion,Shadow,Fleeting dream,1,1,1,1
+zh_071,zh,摇篮,cradle,Shake hands,cradle,1,1,0,0
+zh_072,zh,温床,incubator,Bedroom,incubator,1,1,0,0
+zh_073,zh,烟幕,smoke screen,Screen door,smoke screen,1,1,0,0
+zh_074,zh,牢笼,Cage,Cage,Cage,0,0,0,0
+zh_075,zh,雷区,Danger zone,District,Danger zone,1,1,0,0
+zh_076,zh,火坑,a burning issue,Trouble,Heating pad,1,1,1,1
+zh_077,zh,烙印,Brand,Seal,Brand,1,1,0,0
+zh_078,zh,鸿沟,Gap,Rabbit hole,Digital Divide,1,1,1,1
+zh_079,zh,逆鳞,red line,scaly,red line,1,1,0,0
+zh_080,zh,肥羊,The fat sheep,Fat sheep,Fat sheep,1,1,1,1
+zh_081,zh,肥肉,fat meat,Fat meat,fatness,1,0,1,1
+zh_082,zh,蛀虫,worm,Bug,Troublemaker,1,1,1,1
+zh_083,zh,饭票,Meal card,Ticket,Meal card,1,1,0,0
+zh_084,zh,牛马,Workhorse,bull,Workhorse,1,1,0,0
+zh_085,zh,牛皮,bullheaded,Cowboy,bullheaded,1,1,0,0
+zh_086,zh,马脚,telltale sign,foot in mouth,telltale sign,1,1,0,0
+zh_087,zh,绿灯,Green light,Green light,Go ahead.,0,0,1,1
+zh_088,zh,镀金,gilded,Golden,gilding,1,1,1,1
+zh_089,zh,贴金,gilding,Gold.,gilding,1,1,0,0
+zh_090,zh,烧钱,spend money recklessly,Money,burning money,1,1,1,1
+zh_091,zh,试水,Test the waters,Water.,Test the waters,1,1,0,0
+zh_092,zh,放水,cut corners,Water,give up,1,1,1,1
+zh_093,zh,灌水,Drain the tank.,Watering the plants.,Drain the tank.,1,1,0,0
+zh_094,zh,背锅,Take the blame,pan,Take the blame,1,1,0,0
+zh_095,zh,甩锅,Pass the blame,Drop the pot.,Pass the blame,1,1,0,0
+zh_096,zh,背书,Endorsement,Book,Endorsement,1,1,0,0
+zh_097,zh,站台,platform,Stand.,platform,1,1,0,0
+zh_098,zh,站队,Take sides,Team up,Take sides,1,1,0,0
+zh_099,zh,枪毙,execute,Eliminate,execute,1,1,0,0
+zh_100,zh,腰斩,decapitation,cut down,Cut off at the waist,1,1,1,1
+zh_101,zh,吹风,Ventilate,Breeze,Blow off steam,1,1,1,1
+zh_102,zh,口风,Speech pattern,Breeze,Speech pattern,1,1,0,0
+zh_103,zh,风头,fame,Headwind,fame,1,1,0,0
+zh_104,zh,风浪,Stormy times,Ripple,Stormy times,1,1,0,0
+zh_105,zh,风霜,Hardships,Frostbite,Hardships,1,1,0,0
+zh_106,zh,暖流,Warm current,Warmth,Warm current,1,1,0,0
