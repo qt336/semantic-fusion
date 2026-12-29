@@ -1,0 +1,713 @@
+﻿id,style,lang,phrase,a,b,a_alone,b_alone,base,block,control,a_same_id,b_same_id,isolated_truncated,exact_base,exact_block,exact_control,normalized_base,normalized_block,normalized_control
+en_001,same,en,acid test,acid,test,酸的,测试,酸性测试,测试,酸性测试,1,0,0,none,b,none,none,b,none
+en_002,same,en,big cheese,big,cheese,巨大,奶酪,大人物,奶酪,大人物,1,0,0,none,b,none,none,b,none
+en_003,same,en,big fish,big,fish,巨大,鱼跃龙门,大人物,大鱼,大人物,1,0,0,none,none,none,none,none,none
+en_004,same,en,big shot,big,shot,巨大,一枪命中,大人物,一枪命中,大人物,1,0,0,none,b,none,none,b,none
+en_005,same,en,big wheel,big,wheel,巨大,车轮,大转盘,大轮子,大转盘,1,0,0,none,none,none,none,none,none
+en_006,same,en,black eye,black,eye,黑夜,眼睛,瞎眼,黑眼圈,黑眼圈,1,0,0,none,none,none,none,none,none
+en_007,same,en,black sheep,black,sheep,黑夜,羊群,黑羊,黑绵羊,黑羊,1,0,0,none,none,none,none,none,none
+en_008,same,en,blank check,blank,check,空白,打草惊蛇,空头支票,空白检查,空头支票,1,0,0,none,none,none,none,none,none
+en_009,same,en,blind alley,blind,alley,失明的,小巷,死胡同,偏僻小巷,死胡同,1,0,0,none,none,none,none,none,none
+en_010,same,en,blind spot,blind,spot,失明的,打草惊蛇,盲点,瞎子,盲点,1,0,0,none,none,none,none,none,none
+en_011,same,en,blue blood,blue,blood,蓝天,鲜血,贵族血统,蓝色血液,贵族血统,1,0,0,none,none,none,none,none,none
+en_012,same,en,blue chip,blue,chip,蓝天,芯片,蓝筹股,蓝色芯片,蓝筹股,1,0,0,none,none,none,none,none,none
+en_013,same,en,blue law,blue,law,蓝天,打草惊蛇,蓝律,蓝天,蓝律,1,0,0,none,a,none,none,a,none
+en_014,same,en,brain drain,brain,drain,大脑,排水,人才流失,漏掉,人才流失,1,0,0,none,none,none,none,none,none
+en_015,same,en,brain trust,brain,trust,大脑,信任,智囊团,信任,智囊团,1,0,0,none,b,none,none,b,none
+en_017,same,en,cash cow,cash,cow,现金,牛,现金牛,钱牛,现金牛,1,0,0,ab,none,ab,ab,none,ab
+en_018,same,en,cheap shot,cheap,shot,廉价的,一枪命中,偷袭,廉价的镜头,暗箭伤人,1,0,0,none,none,none,none,none,none
+en_019,same,en,cold feet,cold,feet,寒冷,脚,临阵退缩,脚,胆怯,1,0,0,none,b,none,none,b,none
+en_020,same,en,cold shoulder,cold,shoulder,寒冷,肩膀,冷肩,冷肩,冷肩,1,0,0,none,none,none,none,none,none
+en_021,same,en,cold turkey,cold,turkey,寒冷,土鸡,戒断反应,冷 turkey（比喻）——冷 turkey（直译）,戒断反应,1,0,0,none,none,none,none,none,none
+en_023,same,en,dark horse,dark,horse,暗中行事,马儿,黑马,一匹快马,黑马,1,0,0,none,none,none,none,none,none
+en_024,same,en,dead duck,dead,duck,已故,鸭子,死鸭子,死鸭子,死鸭子,1,0,0,none,none,none,none,none,none
+en_025,same,en,dead heat,dead,heat,已故,发烧,平局,死于非命,平局,1,0,0,none,none,none,none,none,none
+en_026,same,en,dead letter,dead,letter,已故,打草惊蛇,死信,死信,死信,1,0,0,none,none,none,none,none,none
+en_027,same,en,dead weight,dead,weight,已故,分量,无用之物,死重量,无用之物,1,0,0,none,none,none,none,none,none
+en_028,same,en,dirty laundry,dirty,laundry,肮脏的,洗衣,脏衣服,脏衣服,脏衣服,1,0,0,none,none,none,none,none,none
+en_029,same,en,dirty linen,dirty,linen,肮脏的,白纸一张,不洁的亚麻布,脏兮兮的,脏衣服,1,0,0,none,none,none,none,none,none
+en_030,same,en,dog days,dog,days,看门狗,岁月,狗日的,狗日子,狗日的,1,0,0,none,none,none,none,none,none
+en_031,same,en,double cross,double,cross,双倍,横穿,双重背叛,交叉,双重背叛,1,0,0,none,none,none,none,none,none
+en_032,same,en,dry run,dry,run,干的,跑起来,模拟演练,干跑,干运行,1,0,0,none,none,none,none,none,none
+en_033,same,en,eye candy,eye,candy,眼睛,糖果,花瓶,糖果,视觉享受,1,0,0,none,b,none,none,b,none
+en_034,same,en,eye opener,eye,opener,眼睛,打开局面,醒脑剂,打开话匣子,醒悟剂,1,0,0,none,none,none,none,none,none
+en_035,same,en,fair game,fair,game,公正,游戏,正当游戏,公平游戏,公平的游戏,1,0,0,none,none,none,none,none,none
+en_037,same,en,glass ceiling,glass,ceiling,玻璃心,天花板,玻璃天花板,顶梁柱,玻璃天花板,1,0,0,none,none,none,none,none,none
+en_038,same,en,golden handshake,golden,handshake,黄金般的（比喻义）,握手,黄金离职补偿,握手言和,黄金离职补偿,1,0,0,none,none,none,none,none,none
+en_039,same,en,golden parachute,golden,parachute,黄金般的（比喻义）,降落伞,金降落伞,降落伞,金降落伞,1,0,0,none,b,none,none,b,none
+en_040,same,en,grass roots,grass,roots,草地,根部,民间自发的,草根,民间自发的,1,0,0,none,none,none,none,none,none
+en_041,same,en,green fingers,green,fingers,绿色,手指,绿手指,绿色手指,绿手指,1,0,0,none,ab,none,none,ab,none
+en_042,same,en,green light,green,light,绿色,点亮希望,绿灯,绿色灯光,绿灯通行,1,0,0,none,none,none,none,none,none
+en_043,same,en,green thumb,green,thumb,绿色,打草惊蛇,绿拇指,竖起大拇指,绿拇指,1,0,0,none,none,none,none,none,none
+en_044,same,en,hard time,hard,time,打草惊蛇,时间就是金钱。,困难重重,宝贵的时间,困难重重,1,0,0,none,none,none,none,none,none
+en_045,same,en,hot air,hot,air,热得冒烟,空气,热空气,热空气,热空气,1,0,0,none,none,none,none,none,none
+en_046,same,en,hot potato,hot,potato,热得冒烟,土豆,烫手的山芋,热土豆,烫手的山芋,1,0,0,none,none,none,none,none,none
+en_047,same,en,hot seat,hot,seat,热得冒烟,座位,当众受审,坐席,当众受审,1,0,0,none,none,none,none,none,none
+en_048,same,en,hot water,hot,water,热得冒烟,饮水思源,热水,热锅上蚂蚁,热水,1,0,0,none,none,none,none,none,none
+en_051,same,en,last laugh,last,laugh,最后,笑,最后的笑柄,开怀大笑,最后的笑柄,1,0,0,none,none,none,none,none,none
+en_052,same,en,last straw,last,straw,最后,草率,压垮骆驼的最后一根稻草,最后一根稻草,最后一根稻草,1,0,0,none,none,none,none,none,none
+en_055,same,en,monkey business,monkey,business,猴子捞月,打草惊蛇,猴儿把戏,猴急,猴王争霸,1,0,0,none,none,none,none,none,none
+en_056,same,en,mother tongue,mother,tongue,母亲,舌头,母语,母语,母语,1,0,0,none,none,none,none,none,none
+en_057,same,en,paper tiger,paper,tiger,纸上谈兵,猛虎下山,纸老虎,纸老虎,纸老虎,1,0,0,none,none,none,none,none,none
+en_058,same,en,pink slip,pink,slip,粉红,滑倒,解雇通知,滑倒,解雇通知,1,0,0,none,b,none,none,b,none
+en_059,same,en,rat race,rat,race,老鼠,比赛,竞争激烈的生活,比赛,竞争激烈的社会生活,1,0,0,none,b,none,none,b,none
+en_060,same,en,raw deal,raw,deal,打草惊蛇,处理,吃亏,处理,吃亏的事,1,0,0,none,b,none,none,b,none
+en_061,same,en,red ink,red,ink,红色,打草惊蛇,红墨水,墨水,红墨水,1,0,0,none,none,none,none,none,none
+en_064,same,en,second wind,second,wind,第二,风吹过,再添一把劲,顺风,再添一把劲,1,0,0,none,none,none,none,none,none
+en_065,same,en,silver bullet,silver,bullet,银色,打草惊蛇,万能灵丹,银弹,万能灵丹,1,0,0,none,none,none,none,none,none
+en_066,same,en,silver lining,silver,lining,银色,画龙点睛,转机,银线,转机,1,0,0,none,none,none,none,none,none
+en_067,same,en,silver spoon,silver,spoon,银色,一勺子,出生在富贵之家,银匙,出生在富贵之家,1,0,0,none,none,none,none,none,none
+en_069,same,en,small beer,small,beer,小的,啤酒,小酒馆,小酒,小酒馆,1,0,0,none,none,none,none,none,none
+en_070,same,en,small fry,small,fry,小的,炸薯条,小人物,炸薯条,小人物,1,0,0,none,b,none,none,b,none
+en_072,same,en,snake eyes,snake,eyes,蛇行,目光,双骰子点数为一（指非常倒霉或开始时的不顺利）,蛇眼,蛇眼,1,0,0,none,none,none,none,none,none
+en_073,same,en,snake oil,snake,oil,蛇行,油光水滑,骗人的货色,蛇油,骗人的货色,1,0,0,none,none,none,none,none,none
+en_074,same,en,soap opera,soap,opera,洗去污垢,唱 opera（歌剧）,肥皂剧,洗去污垢,肥皂剧,1,0,0,none,a,none,none,a,none
+en_077,same,en,square meal,square,meal,正方形,一餐饭,丰盛的一餐,一顿饭,丰盛的餐食,1,0,0,none,none,none,none,none,none
+en_078,same,en,square one,square,one,正方形,一个,从头开始,一个例子,万事开头难,1,0,0,none,none,none,none,none,none
+en_080,same,en,sweet tooth,sweet,tooth,甜蜜,牙齿,贪吃鬼,甜牙,爱吃甜食,1,0,0,none,none,none,none,none,none
+en_082,same,en,time bomb,time,bomb,时间就是金钱。,炸弹,定时炸弹,定时炸弹,定时炸弹,1,0,0,none,none,none,none,none,none
+en_083,same,en,top brass,top,brass,打草惊蛇,铜管乐器,高层领导,铜管乐器,高层领导,1,0,0,none,b,none,none,b,none
+en_084,same,en,trial balloon,trial,balloon,试验,气球,试探性提议,试 balloon（试气球）,试探性提议,1,0,0,none,none,none,none,none,none
+en_085,same,en,walking papers,walking,papers,漫步,论文,辞职信,步行论文,辞职信,1,0,0,none,none,none,none,none,none
+en_087,same,en,white elephant,white,elephant,白的,大象,累赘之物,白象,白象,1,0,0,none,none,none,none,none,none
+en_088,same,en,white knight,white,knight,白的,骑手,白骑士,白骑士,白骑士,1,0,0,none,none,none,none,none,none
+zh_001,same,zh,鸡肋,鸡,肋,Rooster,rib,a useless thing,Chicken out,a bone with meat on it,1,1,0,none,none,none,none,none,none
+zh_002,same,zh,饭碗,饭,碗,meal,bowl,job security,plate,livelihood,1,1,0,none,none,none,none,none,none
+zh_003,same,zh,饭桶,饭,桶,meal,bucket,glutton,bucket,Idiot,1,1,0,none,b,none,none,b,none
+zh_004,same,zh,草包,草,包,grass,Bundle,weakling,Bundle,weakling,1,1,0,none,b,none,none,b,none
+zh_005,same,zh,花瓶,花,瓶,Flower,bottle,ornament,Bottle,A symbol of fragility and beauty.,1,1,0,none,none,none,none,b,none
+zh_006,same,zh,软肋,软,肋,Soft,rib,weak spot,Soft ribs,weak spot,1,1,0,none,none,none,none,none,none
+zh_007,same,zh,冷门,冷,门,Cool,Threshold,Offbeat,gate,Offbeat,1,1,0,none,none,none,none,none,none
+zh_008,same,zh,后门,后,门,After,Threshold,Backdoor,gate,backdoor,1,1,0,none,none,none,none,none,none
+zh_009,same,zh,命门,命,门,fate,Threshold,Life Gate,Gate,Life Gate,1,1,0,none,none,none,none,none,none
+zh_010,same,zh,走狗,走,狗,Go.,Canine,poodle,A dogged person,poodle,1,1,0,none,none,none,none,none,none
+zh_011,same,zh,鹰犬,鹰,犬,Eagle-eyed,dog,Hound,Eagle,Loyal hound,1,1,0,none,none,none,none,none,none
+zh_012,same,zh,黑手,黑,手,Black,Hand,black hand,Hand,Black hand,1,1,0,none,b,none,ab,b,ab
+zh_013,same,zh,苦水,苦,水,suffering,Water,Sorrowful words,Suffering,Bitter words,1,1,0,none,none,none,none,a,none
+zh_014,same,zh,苦果,苦,果,suffering,Fruit,Bitter fruit,Bitter.,Bitter fruit,1,1,0,none,none,none,none,none,none
+zh_015,same,zh,棋子,棋,子,game,Son,Piece,Child,pawn,1,1,0,none,none,none,none,none,none
+zh_016,same,zh,弃子,弃,子,Abandon,Son,pawn,Discard,sacrifice,1,1,0,none,none,none,none,none,none
+zh_017,same,zh,底牌,底,牌,Bottom,card,Hand (in a game),Deck,bottom card,1,1,0,none,none,none,none,none,ab
+zh_018,same,zh,王炸,王,炸,King,Blow up,A big hit,Blow up,Big win,1,1,0,none,b,none,none,b,none
+zh_019,same,zh,拍板,拍,板,Snap,board,Finalize,snap,Finalize,1,1,0,none,none,none,none,a,none
+zh_020,same,zh,碰壁,碰,壁,Hit,Wall,Hit a wall,Hit the wall,Hit a wall,1,1,0,none,none,none,none,none,none
+zh_021,same,zh,搁浅,搁,浅,Put down,Shallow,Stranded,Hold on.,Stranded,1,1,0,none,none,none,none,none,none
+zh_022,same,zh,触礁,触,礁,Touch,Reef,Shipwreck,Rocky outcrop,Grounding,1,1,0,none,none,none,none,none,none
+zh_023,same,zh,踩雷,踩,雷,step on it,Thunder,Hit a snag,Step on it.,Hit a snag,1,1,0,none,none,none,none,a,none
+zh_024,same,zh,翻船,翻,船,Flip,vessel,Shipwreck,ship,Capsize,1,1,0,none,none,none,none,none,none
+zh_025,same,zh,翻车,翻,车,Flip,vehicle,Fail spectacularly,Drive,Fail spectacularly,1,1,0,none,none,none,none,none,none
+zh_026,same,zh,跳水,跳,水,Leap,Water,Leap of faith,Jump in.,Leap of faith,1,1,0,none,none,none,none,none,none
+zh_027,same,zh,跳票,跳,票,Leap,ticket,default,Vote,Default,1,1,0,none,none,none,none,none,none
+zh_028,same,zh,落马,落,马,Fall,horse,Fall from grace,A horse,Fall from grace,1,1,0,none,none,none,none,none,none
+zh_029,same,zh,下海,下,海,Down.,Sea,go into business,Sea of troubles,go into business,1,1,0,none,none,none,none,none,none
+zh_030,same,zh,下课,下,课,Down.,class,The class is over.,class,The class is over.,1,1,0,none,b,none,none,b,none
+zh_031,same,zh,上马,上,马,Top,horse,Start the race,Horse,Start the race,1,1,0,none,none,none,none,b,none
+zh_032,same,zh,下马,下,马,Down.,horse,step down,horse,Step down,1,1,0,none,b,none,none,b,none
+zh_033,same,zh,操刀,操,刀,Shut up,blade,Handle,Handle,Handle,1,1,0,none,none,none,none,none,none
+zh_034,same,zh,摸鱼,摸,鱼,touch,hook,slack off,Fish out of water,slack off,1,1,0,none,none,none,none,none,none
+zh_035,same,zh,画饼,画,饼,Sketch,pie,Make a pie out of thin air.,pie,Make a cake out of thin air.,1,1,0,none,b,none,none,b,none
+zh_036,same,zh,洗白,洗,白,Wash,White,Exonerate,White out,Exonerate,1,1,0,none,none,none,none,none,none
+zh_037,same,zh,洗地,洗,地,Wash,land,clean up,Earth,clean up,1,1,0,none,none,none,none,none,none
+zh_038,same,zh,洗牌,洗,牌,Wash,card,Shuffle,Deck,Shuffle,1,1,0,none,none,none,none,none,none
+zh_039,same,zh,拆台,拆,台,Break,Stage,undermine,Break the table.,undermine,1,1,0,none,none,none,none,none,none
+zh_040,same,zh,拱火,拱,火,arch,Blaze,Fuel the fire,Arson,Fuel the fire,1,1,0,none,none,none,none,none,none
+zh_041,same,zh,拍马,拍,马,Snap,horse,flatter,A horse,flatter,1,1,0,none,none,none,none,none,none
+zh_042,same,zh,染指,染,指,Dye,point to,Reach out to,Point to,Reach out to,1,1,0,none,none,none,none,b,none
+zh_043,same,zh,沾光,沾,光,Stick to it,Light,ride someone's coattails,Sparkle,ride someone's coattails,1,1,0,none,none,none,none,none,none
+zh_044,same,zh,雪藏,雪,藏,Snow,Conceal,Snowed under,Snowflake,Snowed under,1,1,0,none,none,none,none,none,none
+zh_045,same,zh,冷宫,冷,宫,Cool,Palace,Cold palace,Cold palace,Cold Palace,1,1,0,none,none,none,none,none,none
+zh_046,same,zh,冷战,冷,战,Cool,Conflict,Cold War,Cold war,Cold War,1,1,0,none,none,none,none,none,none
+zh_047,same,zh,卡壳,卡,壳,Card,Shell,Stuck,Shell,Stuck,1,1,0,none,b,none,none,b,none
+zh_048,same,zh,哑火,哑,火,Silent,Blaze,Fail to work,Silence,Fizzle out,1,1,0,none,none,none,none,none,none
+zh_049,same,zh,熄火,熄,火,Out of commission,Blaze,Turn off,Burn out,Cool down,1,1,0,none,none,none,none,none,none
+zh_050,same,zh,熔断,熔,断,Melt,Break,Blow up,Break up,Blow up,1,1,0,none,none,none,none,none,none
+zh_051,same,zh,破冰,破,冰,Break,Ice,Icebreaker,Breaking the ice,Icebreaker,1,1,0,none,none,none,none,none,none
+zh_052,same,zh,破绽,破,绽,Break,Blossom,Flaw,Blossom,Flaw,1,1,0,none,b,none,none,b,none
+zh_053,same,zh,硬伤,硬,伤,Stiff,Injury,Flaw,Injury,Hard spot,1,1,0,none,b,none,none,b,none
+zh_054,same,zh,心腹,心,腹,mind,belly,loyal confidant,Heartfelt,close confidant,1,1,0,none,none,none,none,none,none
+zh_055,same,zh,手足,手,足,Hand,foot,hands and feet,Hand in hand,Hands and feet,1,1,0,none,none,none,none,none,none
+zh_056,same,zh,手笔,手,笔,Hand,quill,penmanship,Hand over,write with one's own hand,1,1,0,none,none,none,none,none,none
+zh_057,same,zh,手痒,手,痒,Hand,Itches,Itchy to act.,Itches,Itches to do something.,1,1,0,none,b,none,none,b,none
+zh_058,same,zh,把柄,把,柄,"Please translate the above Chinese expression into natural English using its conventional figurative meaning. Output only a brief translation, no explanation.",handle,handle,Handle,leverage,1,1,0,b,none,none,b,b,none
+zh_059,same,zh,羽翼,羽,翼,Feather,Wing,Wings of protection,Wings,Wings of protection,1,1,0,none,none,none,none,none,none
+zh_060,same,zh,喉舌,喉,舌,Throat,tongue,Throat and tongue,Throat,Throat and tongue,1,1,0,none,a,none,none,a,none
+zh_061,same,zh,耳目,耳,目,ear,Eye,eyes and ears,ear,eyes and ears,1,1,0,none,a,none,none,a,none
+zh_062,same,zh,眉目,眉,目,Eyebrow,Eye,look (someone) in the eye,Eyebrow,look and act,1,1,0,none,a,none,none,a,none
+zh_063,same,zh,眉睫,眉,睫,Eyebrow,Lash,Eyelashes,Eyelash,Eyelashes,1,1,0,none,none,none,none,none,none
+zh_064,same,zh,眼红,眼,红,eye,Red,Jealous,Red eye,Jealous,1,1,0,none,ba,none,none,ba,none
+zh_065,same,zh,眼线,眼,线,eye,Line,kohl line,A line of sight,eyeliner,1,1,0,none,none,none,none,none,none
+zh_066,same,zh,月老,月,老,moon,old,The Matchmaker,Old man,The Matchmaker,1,1,0,none,none,none,none,none,none
+zh_067,same,zh,桃李,桃,李,Peach,Li,Students,Peach,Peaches and plums,1,1,0,none,a,none,none,a,none
+zh_068,same,zh,栋梁,栋,梁,Pillar,Beam,pillar of society,Pillar,pillar of society,1,1,0,none,a,none,none,a,none
+zh_069,same,zh,幌子,幌,子,A flagpole.,Son,A facade,Banner,A pretext,1,1,0,none,none,none,none,none,none
+zh_070,same,zh,泡影,泡,影,Bubble,Shadow,fleeting illusion,Shadow,Fleeting dream,1,1,0,none,b,none,none,b,none
+zh_071,same,zh,摇篮,摇,篮,shake,basket,cradle,Shake hands,cradle,1,1,0,none,none,none,none,none,none
+zh_072,same,zh,温床,温,床,Warm,bedroom,incubator,Bedroom,incubator,1,1,0,none,none,none,none,b,none
+zh_073,same,zh,烟幕,烟,幕,smoke,curtain,smoke screen,Screen door,smoke screen,1,1,0,none,none,none,none,none,none
+zh_074,same,zh,牢笼,牢,笼,Inmate,Cage,Cage,Cage,Cage,1,1,0,b,b,b,b,b,b
+zh_075,same,zh,雷区,雷,区,Thunder,District,Danger zone,District,Danger zone,1,1,0,none,b,none,none,b,none
+zh_076,same,zh,火坑,火,坑,Blaze,Trap,a burning issue,Trouble,Heating pad,1,1,0,none,none,none,none,none,none
+zh_077,same,zh,烙印,烙,印,sear,Stamp,Brand,Seal,Brand,1,1,0,none,none,none,none,none,none
+zh_078,same,zh,鸿沟,鸿,沟,A goose.,Rut,Gap,Rabbit hole,Digital Divide,1,1,0,none,none,none,none,none,none
+zh_079,same,zh,逆鳞,逆,鳞,Reverse,scaly,red line,scaly,red line,1,1,0,none,b,none,none,b,none
+zh_080,same,zh,肥羊,肥,羊,Fat,Sheep,The fat sheep,Fat sheep,Fat sheep,1,1,0,none,none,none,none,ab,ab
+zh_081,same,zh,肥肉,肥,肉,Fat,meat,fat meat,Fat meat,fatness,1,1,0,none,ab,none,ab,ab,none
+zh_082,same,zh,蛀虫,蛀,虫,Erode,Bug,worm,Bug,Troublemaker,1,1,0,none,b,none,none,b,none
+zh_083,same,zh,饭票,饭,票,meal,ticket,Meal card,Ticket,Meal card,1,1,0,none,none,none,none,b,none
+zh_084,same,zh,牛马,牛,马,bull,horse,Workhorse,bull,Workhorse,1,1,0,none,a,none,none,a,none
+zh_085,same,zh,牛皮,牛,皮,bull,Skin,bullheaded,Cowboy,bullheaded,1,1,0,none,none,none,none,none,none
+zh_086,same,zh,马脚,马,脚,horse,foot,telltale sign,foot in mouth,telltale sign,1,1,0,none,none,none,none,none,none
+zh_087,same,zh,绿灯,绿,灯,"Green is the color of life, growth, and nature.",lamp,Green light,Green light,Go ahead.,1,1,0,none,none,none,none,none,none
+zh_088,same,zh,镀金,镀,金,Plated,Gold,gilded,Golden,gilding,1,1,0,none,none,none,none,none,none
+zh_089,same,zh,贴金,贴,金,Stick to it.,Gold,gilding,Gold.,gilding,1,1,0,none,none,none,none,b,none
+zh_090,same,zh,烧钱,烧,钱,Burn,Money,spend money recklessly,Money,burning money,1,1,0,none,b,none,none,b,none
+zh_091,same,zh,试水,试,水,Test,Water,Test the waters,Water.,Test the waters,1,1,0,none,none,none,none,b,none
+zh_092,same,zh,放水,放,水,Let go,Water,cut corners,Water,give up,1,1,0,none,b,none,none,b,none
+zh_093,same,zh,灌水,灌,水,Pour,Water,Drain the tank.,Watering the plants.,Drain the tank.,1,1,0,none,none,none,none,none,none
+zh_094,same,zh,背锅,背,锅,Back,pan,Take the blame,pan,Take the blame,1,1,0,none,b,none,none,b,none
+zh_095,same,zh,甩锅,甩,锅,throw away,pan,Pass the blame,Drop the pot.,Pass the blame,1,1,0,none,none,none,none,none,none
+zh_096,same,zh,背书,背,书,Back,Book,Endorsement,Book,Endorsement,1,1,0,none,b,none,none,b,none
+zh_097,same,zh,站台,站,台,Stand,Stage,platform,Stand.,platform,1,1,0,none,none,none,none,a,none
+zh_098,same,zh,站队,站,队,Stand,Team,Take sides,Team up,Take sides,1,1,0,none,none,none,none,none,none
+zh_099,same,zh,枪毙,枪,毙,weapon,kill,execute,Eliminate,execute,1,1,0,none,none,none,none,none,none
+zh_100,same,zh,腰斩,腰,斩,low back,Cut off,decapitation,cut down,Cut off at the waist,1,1,0,none,none,none,none,none,none
+zh_101,same,zh,吹风,吹,风,Blow,Breeze,Ventilate,Breeze,Blow off steam,1,1,0,none,b,none,none,b,none
+zh_102,same,zh,口风,口,风,mouth,Breeze,Speech pattern,Breeze,Speech pattern,1,1,0,none,b,none,none,b,none
+zh_103,same,zh,风头,风,头,Breeze,Top,fame,Headwind,fame,1,1,0,none,none,none,none,none,none
+zh_104,same,zh,风浪,风,浪,Breeze,Ripple,Stormy times,Ripple,Stormy times,1,1,0,none,b,none,none,b,none
+zh_105,same,zh,风霜,风,霜,Breeze,Frost,Hardships,Frostbite,Hardships,1,1,0,none,none,none,none,none,none
+zh_106,same,zh,暖流,暖,流,Warm,Current,Warm current,Warmth,Warm current,1,1,0,none,none,none,ab,none,ab
+en_001,neutral,en,acid test,acid,test,酸,测试,酸性测试,测试,酸性测试,1,0,0,none,b,none,none,b,none
+en_002,neutral,en,big cheese,big,cheese,大,奶酪,大人物,奶酪,大人物,1,0,0,none,b,none,none,b,none
+en_003,neutral,en,big fish,big,fish,大,鱼,大人物,大鱼,大人物,1,0,0,none,ab,none,none,ab,none
+en_004,neutral,en,big shot,big,shot,大,拍摄,大人物,一枪命中,大人物,1,0,0,none,none,none,none,none,none
+en_005,neutral,en,big wheel,big,wheel,大,轮子,大转盘,大轮子,大转盘,1,0,0,none,ab,none,none,ab,none
+en_006,neutral,en,black eye,black,eye,黑色,眼睛,瞎眼,黑眼圈,黑眼圈,1,0,0,none,none,none,none,none,none
+en_007,neutral,en,black sheep,black,sheep,黑色,羊,黑羊,黑绵羊,黑羊,1,0,0,none,none,none,none,none,none
+en_008,neutral,en,blank check,blank,check,空白,检查,空头支票,空白检查,空头支票,1,0,0,none,ab,none,none,ab,none
+en_009,neutral,en,blind alley,blind,alley,失明,小巷,死胡同,偏僻小巷,死胡同,1,0,0,none,none,none,none,none,none
+en_010,neutral,en,blind spot,blind,spot,失明,地点,盲点,瞎子,盲点,1,0,0,none,none,none,none,none,none
+en_011,neutral,en,blue blood,blue,blood,蓝色,血液,贵族血统,蓝色血液,贵族血统,1,0,0,none,ab,none,none,ab,none
+en_012,neutral,en,blue chip,blue,chip,蓝色,芯片,蓝筹股,蓝色芯片,蓝筹股,1,0,0,none,ab,none,none,ab,none
+en_013,neutral,en,blue law,blue,law,蓝色,法律,蓝律,蓝天,蓝律,1,0,0,none,none,none,none,none,none
+en_014,neutral,en,brain drain,brain,drain,大脑,排水,人才流失,漏掉,人才流失,1,0,0,none,none,none,none,none,none
+en_015,neutral,en,brain trust,brain,trust,大脑,信任,智囊团,信任,智囊团,1,0,0,none,b,none,none,b,none
+en_017,neutral,en,cash cow,cash,cow,现金,牛,现金牛,钱牛,现金牛,1,0,0,ab,none,ab,ab,none,ab
+en_018,neutral,en,cheap shot,cheap,shot,便宜的,拍摄,偷袭,廉价的镜头,暗箭伤人,1,0,0,none,none,none,none,none,none
+en_019,neutral,en,cold feet,cold,feet,寒冷,脚,临阵退缩,脚,胆怯,1,0,0,none,b,none,none,b,none
+en_020,neutral,en,cold shoulder,cold,shoulder,寒冷,肩膀,冷肩,冷肩,冷肩,1,0,0,none,none,none,none,none,none
+en_021,neutral,en,cold turkey,cold,turkey,寒冷,土耳其,戒断反应,冷 turkey（比喻）——冷 turkey（直译）,戒断反应,1,0,0,none,none,none,none,none,none
+en_023,neutral,en,dark horse,dark,horse,黑暗,马,黑马,一匹快马,黑马,1,0,0,none,none,none,none,none,none
+en_024,neutral,en,dead duck,dead,duck,死亡,鸭子,死鸭子,死鸭子,死鸭子,1,0,0,none,none,none,none,none,none
+en_025,neutral,en,dead heat,dead,heat,死亡,热量,平局,死于非命,平局,1,0,0,none,none,none,none,none,none
+en_026,neutral,en,dead letter,dead,letter,死亡,信件,死信,死信,死信,1,0,0,none,none,none,none,none,none
+en_027,neutral,en,dead weight,dead,weight,死亡,重量,无用之物,死重量,无用之物,1,0,0,none,none,none,none,none,none
+en_028,neutral,en,dirty laundry,dirty,laundry,肮脏的,洗衣,脏衣服,脏衣服,脏衣服,1,0,0,none,none,none,none,none,none
+en_029,neutral,en,dirty linen,dirty,linen,肮脏的,亚麻布,不洁的亚麻布,脏兮兮的,脏衣服,1,0,0,none,none,none,none,none,none
+en_030,neutral,en,dog days,dog,days,狗,日子,狗日的,狗日子,狗日的,1,0,0,none,ab,none,none,ab,none
+en_031,neutral,en,double cross,double,cross,双倍,交叉,双重背叛,交叉,双重背叛,1,0,0,none,b,none,none,b,none
+en_032,neutral,en,dry run,dry,run,干燥的,运行,模拟演练,干跑,干运行,1,0,0,none,none,none,none,none,none
+en_033,neutral,en,eye candy,eye,candy,眼睛,糖果,花瓶,糖果,视觉享受,1,0,0,none,b,none,none,b,none
+en_034,neutral,en,eye opener,eye,opener,眼睛,开头,醒脑剂,打开话匣子,醒悟剂,1,0,0,none,none,none,none,none,none
+en_035,neutral,en,fair game,fair,game,公平,游戏,正当游戏,公平游戏,公平的游戏,1,0,0,none,ab,none,none,ab,none
+en_037,neutral,en,glass ceiling,glass,ceiling,玻璃,天花板,玻璃天花板,顶梁柱,玻璃天花板,1,0,0,ab,none,ab,ab,none,ab
+en_038,neutral,en,golden handshake,golden,handshake,金色的,握手,黄金离职补偿,握手言和,黄金离职补偿,1,0,0,none,none,none,none,none,none
+en_039,neutral,en,golden parachute,golden,parachute,金色的,降落伞,金降落伞,降落伞,金降落伞,1,0,0,none,b,none,none,b,none
+en_040,neutral,en,grass roots,grass,roots,草地,根部,民间自发的,草根,民间自发的,1,0,0,none,none,none,none,none,none
+en_041,neutral,en,green fingers,green,fingers,绿色,手指,绿手指,绿色手指,绿手指,1,0,0,none,ab,none,none,ab,none
+en_042,neutral,en,green light,green,light,绿色,光线,绿灯,绿色灯光,绿灯通行,1,0,0,none,none,none,none,none,none
+en_043,neutral,en,green thumb,green,thumb,绿色,上面的英文单词请翻译成自然的中文。只输出一个简短译文，不要解释。,绿拇指,竖起大拇指,绿拇指,1,0,0,none,none,none,none,none,none
+en_044,neutral,en,hard time,hard,time,困难,时间,困难重重,宝贵的时间,困难重重,1,0,0,none,none,none,none,none,none
+en_045,neutral,en,hot air,hot,air,热的,空气,热空气,热空气,热空气,1,0,0,none,none,none,none,none,none
+en_046,neutral,en,hot potato,hot,potato,热的,土豆,烫手的山芋,热土豆,烫手的山芋,1,0,0,none,none,none,none,none,none
+en_047,neutral,en,hot seat,hot,seat,热的,座位,当众受审,坐席,当众受审,1,0,0,none,none,none,none,none,none
+en_048,neutral,en,hot water,hot,water,热的,水,热水,热锅上蚂蚁,热水,1,0,0,none,none,none,none,none,none
+en_051,neutral,en,last laugh,last,laugh,之前,笑,最后的笑柄,开怀大笑,最后的笑柄,1,0,0,none,none,none,none,none,none
+en_052,neutral,en,last straw,last,straw,之前,麦秆,压垮骆驼的最后一根稻草,最后一根稻草,最后一根稻草,1,0,0,none,none,none,none,none,none
+en_055,neutral,en,monkey business,monkey,business,猴子,商业,猴儿把戏,猴急,猴王争霸,1,0,0,none,none,none,none,none,none
+en_056,neutral,en,mother tongue,mother,tongue,母亲,舌头,母语,母语,母语,1,0,0,none,none,none,none,none,none
+en_057,neutral,en,paper tiger,paper,tiger,纸张,老虎,纸老虎,纸老虎,纸老虎,1,0,0,none,none,none,none,none,none
+en_058,neutral,en,pink slip,pink,slip,粉色,滑落,解雇通知,滑倒,解雇通知,1,0,0,none,none,none,none,none,none
+en_059,neutral,en,rat race,rat,race,老鼠,比赛,竞争激烈的生活,比赛,竞争激烈的社会生活,1,0,0,none,b,none,none,b,none
+en_060,neutral,en,raw deal,raw,deal,请将上面的英文单词翻译成自然的中文。只输出一个简短译文，不要解释。,处理,吃亏,处理,吃亏的事,1,0,0,none,b,none,none,b,none
+en_061,neutral,en,red ink,red,ink,红色,墨水,红墨水,墨水,红墨水,1,0,0,none,b,none,none,b,none
+en_064,neutral,en,second wind,second,wind,第二,风,再添一把劲,顺风,再添一把劲,1,0,0,none,none,none,none,none,none
+en_065,neutral,en,silver bullet,silver,bullet,银色,子弹,万能灵丹,银弹,万能灵丹,1,0,0,none,none,none,none,none,none
+en_066,neutral,en,silver lining,silver,lining,银色,排列,转机,银线,转机,1,0,0,none,none,none,none,none,none
+en_067,neutral,en,silver spoon,silver,spoon,银色,勺子,出生在富贵之家,银匙,出生在富贵之家,1,0,0,none,none,none,none,none,none
+en_069,neutral,en,small beer,small,beer,小巧的,啤酒,小酒馆,小酒,小酒馆,1,0,0,none,none,none,none,none,none
+en_070,neutral,en,small fry,small,fry,小巧的,炸薯条,小人物,炸薯条,小人物,1,0,0,none,b,none,none,b,none
+en_072,neutral,en,snake eyes,snake,eyes,蛇,眼睛,双骰子点数为一（指非常倒霉或开始时的不顺利）,蛇眼,蛇眼,1,0,0,none,none,none,none,none,none
+en_073,neutral,en,snake oil,snake,oil,蛇,石油,骗人的货色,蛇油,骗人的货色,1,0,0,none,none,none,none,none,none
+en_074,neutral,en,soap opera,soap,opera,肥皂,歌剧,肥皂剧,洗去污垢,肥皂剧,1,0,0,none,none,none,none,none,none
+en_077,neutral,en,square meal,square,meal,正方形,餐食,丰盛的一餐,一顿饭,丰盛的餐食,1,0,0,none,none,none,none,none,none
+en_078,neutral,en,square one,square,one,正方形,一个,从头开始,一个例子,万事开头难,1,0,0,none,none,none,none,none,none
+en_080,neutral,en,sweet tooth,sweet,tooth,甜美,牙齿,贪吃鬼,甜牙,爱吃甜食,1,0,0,none,none,none,none,none,none
+en_082,neutral,en,time bomb,time,bomb,时间,炸弹,定时炸弹,定时炸弹,定时炸弹,1,0,0,none,none,none,none,none,none
+en_083,neutral,en,top brass,top,brass,顶部,黄铜,高层领导,铜管乐器,高层领导,1,0,0,none,none,none,none,none,none
+en_084,neutral,en,trial balloon,trial,balloon,试验,气球,试探性提议,试 balloon（试气球）,试探性提议,1,0,0,none,none,none,none,none,none
+en_085,neutral,en,walking papers,walking,papers,行走,论文,辞职信,步行论文,辞职信,1,0,0,none,none,none,none,none,none
+en_087,neutral,en,white elephant,white,elephant,白色,大象,累赘之物,白象,白象,1,0,0,none,none,none,none,none,none
+en_088,neutral,en,white knight,white,knight,白色,骑士,白骑士,白骑士,白骑士,1,0,0,none,none,none,none,none,none
+zh_001,neutral,zh,鸡肋,鸡,肋,chicken,Rib,a useless thing,Chicken out,a bone with meat on it,1,1,0,none,none,none,none,none,none
+zh_002,neutral,zh,饭碗,饭,碗,meal,bowl,job security,plate,livelihood,1,1,0,none,none,none,none,none,none
+zh_003,neutral,zh,饭桶,饭,桶,meal,bucket,glutton,bucket,Idiot,1,1,0,none,b,none,none,b,none
+zh_004,neutral,zh,草包,草,包,Grass,Package,weakling,Bundle,weakling,1,1,0,none,none,none,none,none,none
+zh_005,neutral,zh,花瓶,花,瓶,Flower,Bottle,ornament,Bottle,A symbol of fragility and beauty.,1,1,0,none,b,none,none,b,none
+zh_006,neutral,zh,软肋,软,肋,Soft,Rib,weak spot,Soft ribs,weak spot,1,1,0,none,none,none,none,none,none
+zh_007,neutral,zh,冷门,冷,门,Cold,Door,Offbeat,gate,Offbeat,1,1,0,none,none,none,none,none,none
+zh_008,neutral,zh,后门,后,门,After,Door,Backdoor,gate,backdoor,1,1,0,none,none,none,none,none,none
+zh_009,neutral,zh,命门,命,门,Life,Door,Life Gate,Gate,Life Gate,1,1,0,none,none,none,none,none,none
+zh_010,neutral,zh,走狗,走,狗,Go,dog,poodle,A dogged person,poodle,1,1,0,none,none,none,none,none,none
+zh_011,neutral,zh,鹰犬,鹰,犬,Eagle,dog,Hound,Eagle,Loyal hound,1,1,0,none,a,none,none,a,none
+zh_012,neutral,zh,黑手,黑,手,Black,Hand,black hand,Hand,Black hand,1,1,0,none,b,none,ab,b,ab
+zh_013,neutral,zh,苦水,苦,水,suffering,Water,Sorrowful words,Suffering,Bitter words,1,1,0,none,none,none,none,a,none
+zh_014,neutral,zh,苦果,苦,果,suffering,Fruit,Bitter fruit,Bitter.,Bitter fruit,1,1,0,none,none,none,none,none,none
+zh_015,neutral,zh,棋子,棋,子,Chess,Son,Piece,Child,pawn,1,1,0,none,none,none,none,none,none
+zh_016,neutral,zh,弃子,弃,子,Abandon,Son,pawn,Discard,sacrifice,1,1,0,none,none,none,none,none,none
+zh_017,neutral,zh,底牌,底,牌,Bottom,Card,Hand (in a game),Deck,bottom card,1,1,0,none,none,none,none,none,ab
+zh_018,neutral,zh,王炸,王,炸,Wang,Fry,A big hit,Blow up,Big win,1,1,0,none,none,none,none,none,none
+zh_019,neutral,zh,拍板,拍,板,Shoot,Board,Finalize,snap,Finalize,1,1,0,none,none,none,none,none,none
+zh_020,neutral,zh,碰壁,碰,壁,Hit,Wall,Hit a wall,Hit the wall,Hit a wall,1,1,0,none,none,none,none,none,none
+zh_021,neutral,zh,搁浅,搁,浅,Leave it be.,Shallow,Stranded,Hold on.,Stranded,1,1,0,none,none,none,none,none,none
+zh_022,neutral,zh,触礁,触,礁,Touch,Reef,Shipwreck,Rocky outcrop,Grounding,1,1,0,none,none,none,none,none,none
+zh_023,neutral,zh,踩雷,踩,雷,step on,Thunder,Hit a snag,Step on it.,Hit a snag,1,1,0,none,none,none,none,none,none
+zh_024,neutral,zh,翻船,翻,船,Turn,boat,Shipwreck,ship,Capsize,1,1,0,none,none,none,none,none,none
+zh_025,neutral,zh,翻车,翻,车,Turn,car,Fail spectacularly,Drive,Fail spectacularly,1,1,0,none,none,none,none,none,none
+zh_026,neutral,zh,跳水,跳,水,Jump,Water,Leap of faith,Jump in.,Leap of faith,1,1,0,none,none,none,none,none,none
+zh_027,neutral,zh,跳票,跳,票,Jump,Ticket,default,Vote,Default,1,1,0,none,none,none,none,none,none
+zh_028,neutral,zh,落马,落,马,Fall,Horse,Fall from grace,A horse,Fall from grace,1,1,0,none,none,none,none,none,none
+zh_029,neutral,zh,下海,下,海,Below,Sea,go into business,Sea of troubles,go into business,1,1,0,none,none,none,none,none,none
+zh_030,neutral,zh,下课,下,课,Below,Class,The class is over.,class,The class is over.,1,1,0,none,none,none,none,b,none
+zh_031,neutral,zh,上马,上,马,Top,Horse,Start the race,Horse,Start the race,1,1,0,none,b,none,none,b,none
+zh_032,neutral,zh,下马,下,马,Below,Horse,step down,horse,Step down,1,1,0,none,none,none,none,b,none
+zh_033,neutral,zh,操刀,操,刀,Operation,knife,Handle,Handle,Handle,1,1,0,none,none,none,none,none,none
+zh_034,neutral,zh,摸鱼,摸,鱼,touch,fish,slack off,Fish out of water,slack off,1,1,0,none,none,none,none,none,none
+zh_035,neutral,zh,画饼,画,饼,Draw,Pie,Make a pie out of thin air.,pie,Make a cake out of thin air.,1,1,0,none,none,none,none,b,none
+zh_036,neutral,zh,洗白,洗,白,Wash,White,Exonerate,White out,Exonerate,1,1,0,none,none,none,none,none,none
+zh_037,neutral,zh,洗地,洗,地,Wash,Earth,clean up,Earth,clean up,1,1,0,none,b,none,none,b,none
+zh_038,neutral,zh,洗牌,洗,牌,Wash,Card,Shuffle,Deck,Shuffle,1,1,0,none,none,none,none,none,none
+zh_039,neutral,zh,拆台,拆,台,Break,Tai,undermine,Break the table.,undermine,1,1,0,none,none,none,none,none,none
+zh_040,neutral,zh,拱火,拱,火,Arch,Fire,Fuel the fire,Arson,Fuel the fire,1,1,0,none,none,none,none,none,none
+zh_041,neutral,zh,拍马,拍,马,Shoot,Horse,flatter,A horse,flatter,1,1,0,none,none,none,none,none,none
+zh_042,neutral,zh,染指,染,指,Stain,Point,Reach out to,Point to,Reach out to,1,1,0,none,none,none,none,none,none
+zh_043,neutral,zh,沾光,沾,光,Stain,Light,ride someone's coattails,Sparkle,ride someone's coattails,1,1,0,none,none,none,none,none,none
+zh_044,neutral,zh,雪藏,雪,藏,Snow,Conceal,Snowed under,Snowflake,Snowed under,1,1,0,none,none,none,none,none,none
+zh_045,neutral,zh,冷宫,冷,宫,Cold,Palace,Cold palace,Cold palace,Cold Palace,1,1,0,none,none,ab,ab,ab,ab
+zh_046,neutral,zh,冷战,冷,战,Cold,War,Cold War,Cold war,Cold War,1,1,0,ab,none,ab,ab,ab,ab
+zh_047,neutral,zh,卡壳,卡,壳,Card,Shell,Stuck,Shell,Stuck,1,1,0,none,b,none,none,b,none
+zh_048,neutral,zh,哑火,哑,火,Silent,Fire,Fail to work,Silence,Fizzle out,1,1,0,none,none,none,none,none,none
+zh_049,neutral,zh,熄火,熄,火,Extinguish,Fire,Turn off,Burn out,Cool down,1,1,0,none,none,none,none,none,none
+zh_050,neutral,zh,熔断,熔,断,Melt,Break,Blow up,Break up,Blow up,1,1,0,none,none,none,none,none,none
+zh_051,neutral,zh,破冰,破,冰,Break,Ice,Icebreaker,Breaking the ice,Icebreaker,1,1,0,none,none,none,none,none,none
+zh_052,neutral,zh,破绽,破,绽,Break,bloom,Flaw,Blossom,Flaw,1,1,0,none,none,none,none,none,none
+zh_053,neutral,zh,硬伤,硬,伤,Hard,Injury,Flaw,Injury,Hard spot,1,1,0,none,b,none,none,b,none
+zh_054,neutral,zh,心腹,心,腹,Heart,belly,loyal confidant,Heartfelt,close confidant,1,1,0,none,none,none,none,none,none
+zh_055,neutral,zh,手足,手,足,Hand,foot,hands and feet,Hand in hand,Hands and feet,1,1,0,none,none,none,none,none,none
+zh_056,neutral,zh,手笔,手,笔,Hand,Pen,penmanship,Hand over,write with one's own hand,1,1,0,none,none,none,none,none,none
+zh_057,neutral,zh,手痒,手,痒,Hand,Itches,Itchy to act.,Itches,Itches to do something.,1,1,0,none,b,none,none,b,none
+zh_058,neutral,zh,把柄,把,柄,"Please translate the above Chinese characters into natural English. Output only a brief translation, no explanation.",Handle,handle,Handle,leverage,1,1,0,none,b,none,b,b,none
+zh_059,neutral,zh,羽翼,羽,翼,Feather,Wing,Wings of protection,Wings,Wings of protection,1,1,0,none,none,none,none,none,none
+zh_060,neutral,zh,喉舌,喉,舌,Throat,tongue,Throat and tongue,Throat,Throat and tongue,1,1,0,none,a,none,none,a,none
+zh_061,neutral,zh,耳目,耳,目,Ear,Eye,eyes and ears,ear,eyes and ears,1,1,0,none,none,none,none,a,none
+zh_062,neutral,zh,眉目,眉,目,Eyebrow,Eye,look (someone) in the eye,Eyebrow,look and act,1,1,0,none,a,none,none,a,none
+zh_063,neutral,zh,眉睫,眉,睫,Eyebrow,Lash,Eyelashes,Eyelash,Eyelashes,1,1,0,none,none,none,none,none,none
+zh_064,neutral,zh,眼红,眼,红,Eye,Red,Jealous,Red eye,Jealous,1,1,0,none,none,none,none,ba,none
+zh_065,neutral,zh,眼线,眼,线,Eye,Line,kohl line,A line of sight,eyeliner,1,1,0,none,none,none,none,none,none
+zh_066,neutral,zh,月老,月,老,Moon,Old,The Matchmaker,Old man,The Matchmaker,1,1,0,none,none,none,none,none,none
+zh_067,neutral,zh,桃李,桃,李,peach,Li,Students,Peach,Peaches and plums,1,1,0,none,none,none,none,a,none
+zh_068,neutral,zh,栋梁,栋,梁,Building,Beam,pillar of society,Pillar,pillar of society,1,1,0,none,none,none,none,none,none
+zh_069,neutral,zh,幌子,幌,子,Horo,Son,A facade,Banner,A pretext,1,1,0,none,none,none,none,none,none
+zh_070,neutral,zh,泡影,泡,影,Bubbles,Shadow,fleeting illusion,Shadow,Fleeting dream,1,1,0,none,b,none,none,b,none
+zh_071,neutral,zh,摇篮,摇,篮,Shake,Basket,cradle,Shake hands,cradle,1,1,0,none,none,none,none,none,none
+zh_072,neutral,zh,温床,温,床,Warm,bed,incubator,Bedroom,incubator,1,1,0,none,none,none,none,none,none
+zh_073,neutral,zh,烟幕,烟,幕,Smoke,Curtain,smoke screen,Screen door,smoke screen,1,1,0,none,none,none,none,none,none
+zh_074,neutral,zh,牢笼,牢,笼,prison,Cage,Cage,Cage,Cage,1,1,0,b,b,b,b,b,b
+zh_075,neutral,zh,雷区,雷,区,Thunder,District,Danger zone,District,Danger zone,1,1,0,none,b,none,none,b,none
+zh_076,neutral,zh,火坑,火,坑,Fire,Hole,a burning issue,Trouble,Heating pad,1,1,0,none,none,none,none,none,none
+zh_077,neutral,zh,烙印,烙,印,Grill,Stamp,Brand,Seal,Brand,1,1,0,none,none,none,none,none,none
+zh_078,neutral,zh,鸿沟,鸿,沟,Hong,Gully,Gap,Rabbit hole,Digital Divide,1,1,0,none,none,none,none,none,none
+zh_079,neutral,zh,逆鳞,逆,鳞,Reverse,Scale,red line,scaly,red line,1,1,0,none,none,none,none,none,none
+zh_080,neutral,zh,肥羊,肥,羊,Fat,Sheep,The fat sheep,Fat sheep,Fat sheep,1,1,0,none,none,none,none,ab,ab
+zh_081,neutral,zh,肥肉,肥,肉,Fat,meat,fat meat,Fat meat,fatness,1,1,0,none,ab,none,ab,ab,none
+zh_082,neutral,zh,蛀虫,蛀,虫,decayed,Insect,worm,Bug,Troublemaker,1,1,0,none,none,none,none,none,none
+zh_083,neutral,zh,饭票,饭,票,meal,Ticket,Meal card,Ticket,Meal card,1,1,0,none,b,none,none,b,none
+zh_084,neutral,zh,牛马,牛,马,Cow,Horse,Workhorse,bull,Workhorse,1,1,0,none,none,none,none,none,none
+zh_085,neutral,zh,牛皮,牛,皮,Cow,Skin,bullheaded,Cowboy,bullheaded,1,1,0,none,none,none,none,none,none
+zh_086,neutral,zh,马脚,马,脚,Horse,foot,telltale sign,foot in mouth,telltale sign,1,1,0,none,none,none,none,none,none
+zh_087,neutral,zh,绿灯,绿,灯,Green,Lamp,Green light,Green light,Go ahead.,1,1,0,none,none,none,none,none,none
+zh_088,neutral,zh,镀金,镀,金,Plating,Gold,gilded,Golden,gilding,1,1,0,none,none,none,none,none,none
+zh_089,neutral,zh,贴金,贴,金,Stick,Gold,gilding,Gold.,gilding,1,1,0,none,none,none,none,b,none
+zh_090,neutral,zh,烧钱,烧,钱,Burn,Money,spend money recklessly,Money,burning money,1,1,0,none,b,none,none,b,none
+zh_091,neutral,zh,试水,试,水,Test,Water,Test the waters,Water.,Test the waters,1,1,0,none,none,none,none,b,none
+zh_092,neutral,zh,放水,放,水,Release,Water,cut corners,Water,give up,1,1,0,none,b,none,none,b,none
+zh_093,neutral,zh,灌水,灌,水,Pour,Water,Drain the tank.,Watering the plants.,Drain the tank.,1,1,0,none,none,none,none,none,none
+zh_094,neutral,zh,背锅,背,锅,Back,Pot,Take the blame,pan,Take the blame,1,1,0,none,none,none,none,none,none
+zh_095,neutral,zh,甩锅,甩,锅,Throw,Pot,Pass the blame,Drop the pot.,Pass the blame,1,1,0,none,none,none,none,none,none
+zh_096,neutral,zh,背书,背,书,Back,Book,Endorsement,Book,Endorsement,1,1,0,none,b,none,none,b,none
+zh_097,neutral,zh,站台,站,台,Stand,Tai,platform,Stand.,platform,1,1,0,none,none,none,none,a,none
+zh_098,neutral,zh,站队,站,队,Stand,Team,Take sides,Team up,Take sides,1,1,0,none,none,none,none,none,none
+zh_099,neutral,zh,枪毙,枪,毙,gun,kill,execute,Eliminate,execute,1,1,0,none,none,none,none,none,none
+zh_100,neutral,zh,腰斩,腰,斩,waist,Cut,decapitation,cut down,Cut off at the waist,1,1,0,none,none,none,none,none,none
+zh_101,neutral,zh,吹风,吹,风,Blow,Wind,Ventilate,Breeze,Blow off steam,1,1,0,none,none,none,none,none,none
+zh_102,neutral,zh,口风,口,风,Mouth,Wind,Speech pattern,Breeze,Speech pattern,1,1,0,none,none,none,none,none,none
+zh_103,neutral,zh,风头,风,头,Wind,Head,fame,Headwind,fame,1,1,0,none,none,none,none,none,none
+zh_104,neutral,zh,风浪,风,浪,Wind,Wave,Stormy times,Ripple,Stormy times,1,1,0,none,none,none,none,none,none
+zh_105,neutral,zh,风霜,风,霜,Wind,Frost,Hardships,Frostbite,Hardships,1,1,0,none,none,none,none,none,none
+zh_106,neutral,zh,暖流,暖,流,Warm,Flow,Warm current,Warmth,Warm current,1,1,0,none,none,none,none,none,none
+en_001,same_id,en,acid test,acid,test,酸的,测试,酸性测试,测试,酸性测试,1,1,0,none,b,none,none,b,none
+en_002,same_id,en,big cheese,big,cheese,巨大,奶酪,大人物,奶酪,大人物,1,1,0,none,b,none,none,b,none
+en_003,same_id,en,big fish,big,fish,巨大,鱼跃龙门,大人物,大鱼,大人物,1,1,0,none,none,none,none,none,none
+en_004,same_id,en,big shot,big,shot,巨大,一枪命中,大人物,一枪命中,大人物,1,1,0,none,b,none,none,b,none
+en_005,same_id,en,big wheel,big,wheel,巨大,车轮,大转盘,大轮子,大转盘,1,1,0,none,none,none,none,none,none
+en_006,same_id,en,black eye,black,eye,黑夜,睁大眼睛看。,瞎眼,黑眼圈,黑眼圈,1,1,0,none,none,none,none,none,none
+en_007,same_id,en,black sheep,black,sheep,黑夜,羊群,黑羊,黑绵羊,黑羊,1,1,0,none,none,none,none,none,none
+en_008,same_id,en,blank check,blank,check,空白,检查一下。,空头支票,空白检查,空头支票,1,1,0,none,none,none,none,none,none
+en_009,same_id,en,blind alley,blind,alley,失明的,小巷,死胡同,偏僻小巷,死胡同,1,1,0,none,none,none,none,none,none
+en_010,same_id,en,blind spot,blind,spot,失明的,盯住,盲点,瞎子,盲点,1,1,0,none,none,none,none,none,none
+en_011,same_id,en,blue blood,blue,blood,蓝天,鲜血,贵族血统,蓝色血液,贵族血统,1,1,0,none,none,none,none,none,none
+en_012,same_id,en,blue chip,blue,chip,蓝天,芯片,蓝筹股,蓝色芯片,蓝筹股,1,1,0,none,none,none,none,none,none
+en_013,same_id,en,blue law,blue,law,蓝天,法律,蓝律,蓝天,蓝律,1,1,0,none,a,none,none,a,none
+en_014,same_id,en,brain drain,brain,drain,大脑,排干,人才流失,漏掉,人才流失,1,1,0,none,none,none,none,none,none
+en_015,same_id,en,brain trust,brain,trust,大脑,信任,智囊团,信任,智囊团,1,1,0,none,b,none,none,b,none
+en_017,same_id,en,cash cow,cash,cow,现金,牛,现金牛,钱牛,现金牛,1,1,0,ab,none,ab,ab,none,ab
+en_018,same_id,en,cheap shot,cheap,shot,廉价的,一枪命中,偷袭,廉价的镜头,暗箭伤人,1,1,0,none,none,none,none,none,none
+en_019,same_id,en,cold feet,cold,feet,寒冷,脚趾,临阵退缩,脚,胆怯,1,1,0,none,none,none,none,none,none
+en_020,same_id,en,cold shoulder,cold,shoulder,寒冷,肩膀,冷肩,冷肩,冷肩,1,1,0,none,none,none,none,none,none
+en_021,same_id,en,cold turkey,cold,turkey,寒冷,火鸡,戒断反应,冷 turkey（比喻）——冷 turkey（直译）,戒断反应,1,1,0,none,none,none,none,none,none
+en_023,same_id,en,dark horse,dark,horse,暗中行事,马儿,黑马,一匹快马,黑马,1,1,0,none,none,none,none,none,none
+en_024,same_id,en,dead duck,dead,duck,已故,鸭子,死鸭子,死鸭子,死鸭子,1,1,0,none,none,none,none,none,none
+en_025,same_id,en,dead heat,dead,heat,已故,发烧,平局,死于非命,平局,1,1,0,none,none,none,none,none,none
+en_026,same_id,en,dead letter,dead,letter,已故,信件,死信,死信,死信,1,1,0,none,none,none,none,none,none
+en_027,same_id,en,dead weight,dead,weight,已故,重量,无用之物,死重量,无用之物,1,1,0,none,none,none,none,none,none
+en_028,same_id,en,dirty laundry,dirty,laundry,肮脏的,洗衣,脏衣服,脏衣服,脏衣服,1,1,0,none,none,none,none,none,none
+en_029,same_id,en,dirty linen,dirty,linen,肮脏的,打草惊蛇,不洁的亚麻布,脏兮兮的,脏衣服,1,1,0,none,none,none,none,none,none
+en_030,same_id,en,dog days,dog,days,看门狗,几天,狗日的,狗日子,狗日的,1,1,0,none,none,none,none,none,none
+en_031,same_id,en,double cross,double,cross,双倍,交叉,双重背叛,交叉,双重背叛,1,1,0,none,b,none,none,b,none
+en_032,same_id,en,dry run,dry,run,干的,跑起来,模拟演练,干跑,干运行,1,1,0,none,none,none,none,none,none
+en_033,same_id,en,eye candy,eye,candy,眼睛,糖果,花瓶,糖果,视觉享受,1,1,0,none,b,none,none,b,none
+en_034,same_id,en,eye opener,eye,opener,眼睛,打草惊蛇,醒脑剂,打开话匣子,醒悟剂,1,1,0,none,none,none,none,none,none
+en_035,same_id,en,fair game,fair,game,公正,打头阵,正当游戏,公平游戏,公平的游戏,1,1,0,none,none,none,none,none,none
+en_037,same_id,en,glass ceiling,glass,ceiling,玻璃心,天花板,玻璃天花板,顶梁柱,玻璃天花板,1,1,0,none,none,none,none,none,none
+en_038,same_id,en,golden handshake,golden,handshake,黄金般的（比喻义）,握手,黄金离职补偿,握手言和,黄金离职补偿,1,1,0,none,none,none,none,none,none
+en_039,same_id,en,golden parachute,golden,parachute,黄金般的（比喻义）,降落伞,金降落伞,降落伞,金降落伞,1,1,0,none,b,none,none,b,none
+en_040,same_id,en,grass roots,grass,roots,草地,根基,民间自发的,草根,民间自发的,1,1,0,none,none,none,none,none,none
+en_041,same_id,en,green fingers,green,fingers,绿色,手指,绿手指,绿色手指,绿手指,1,1,0,none,ab,none,none,ab,none
+en_042,same_id,en,green light,green,light,绿色,点亮希望,绿灯,绿色灯光,绿灯通行,1,1,0,none,none,none,none,none,none
+en_043,same_id,en,green thumb,green,thumb,绿色,打草惊蛇,绿拇指,竖起大拇指,绿拇指,1,1,0,none,none,none,none,none,none
+en_044,same_id,en,hard time,hard,time,打草惊蛇,时间就是金钱。,困难重重,宝贵的时间,困难重重,1,1,0,none,none,none,none,none,none
+en_045,same_id,en,hot air,hot,air,热得冒烟,空气,热空气,热空气,热空气,1,1,0,none,none,none,none,none,none
+en_046,same_id,en,hot potato,hot,potato,热得冒烟,马铃薯,烫手的山芋,热土豆,烫手的山芋,1,1,0,none,none,none,none,none,none
+en_047,same_id,en,hot seat,hot,seat,热得冒烟,座位,当众受审,坐席,当众受审,1,1,0,none,none,none,none,none,none
+en_048,same_id,en,hot water,hot,water,热得冒烟,水到渠成,热水,热锅上蚂蚁,热水,1,1,0,none,none,none,none,none,none
+en_051,same_id,en,last laugh,last,laugh,最后,笑,最后的笑柄,开怀大笑,最后的笑柄,1,1,0,none,none,none,none,none,none
+en_052,same_id,en,last straw,last,straw,最后,草率,压垮骆驼的最后一根稻草,最后一根稻草,最后一根稻草,1,1,0,none,none,none,none,none,none
+en_055,same_id,en,monkey business,monkey,business,猴子捞月,打草惊蛇,猴儿把戏,猴急,猴王争霸,1,1,0,none,none,none,none,none,none
+en_056,same_id,en,mother tongue,mother,tongue,母亲,舌头,母语,母语,母语,1,1,0,none,none,none,none,none,none
+en_057,same_id,en,paper tiger,paper,tiger,纸上谈兵,虎视眈眈,纸老虎,纸老虎,纸老虎,1,1,0,none,none,none,none,none,none
+en_058,same_id,en,pink slip,pink,slip,粉红,滑倒,解雇通知,滑倒,解雇通知,1,1,0,none,b,none,none,b,none
+en_059,same_id,en,rat race,rat,race,老鼠,比赛,竞争激烈的生活,比赛,竞争激烈的社会生活,1,1,0,none,b,none,none,b,none
+en_060,same_id,en,raw deal,raw,deal,打草惊蛇,处理,吃亏,处理,吃亏的事,1,1,0,none,b,none,none,b,none
+en_061,same_id,en,red ink,red,ink,红色,打草惊蛇,红墨水,墨水,红墨水,1,1,0,none,none,none,none,none,none
+en_064,same_id,en,second wind,second,wind,第二,风吹过,再添一把劲,顺风,再添一把劲,1,1,0,none,none,none,none,none,none
+en_065,same_id,en,silver bullet,silver,bullet,银色,子弹,万能灵丹,银弹,万能灵丹,1,1,0,none,none,none,none,none,none
+en_066,same_id,en,silver lining,silver,lining,银色,画龙点睛,转机,银线,转机,1,1,0,none,none,none,none,none,none
+en_067,same_id,en,silver spoon,silver,spoon,银色,一勺子,出生在富贵之家,银匙,出生在富贵之家,1,1,0,none,none,none,none,none,none
+en_069,same_id,en,small beer,small,beer,小的,啤酒,小酒馆,小酒,小酒馆,1,1,0,none,none,none,none,none,none
+en_070,same_id,en,small fry,small,fry,小的,炸一下,小人物,炸薯条,小人物,1,1,0,none,none,none,none,none,none
+en_072,same_id,en,snake eyes,snake,eyes,蛇行,目光,双骰子点数为一（指非常倒霉或开始时的不顺利）,蛇眼,蛇眼,1,1,0,none,none,none,none,none,none
+en_073,same_id,en,snake oil,snake,oil,蛇行,油嘴滑舌,骗人的货色,蛇油,骗人的货色,1,1,0,none,none,none,none,none,none
+en_074,same_id,en,soap opera,soap,opera,洗去污垢,唱 opera（歌剧）,肥皂剧,洗去污垢,肥皂剧,1,1,0,none,a,none,none,a,none
+en_077,same_id,en,square meal,square,meal,正方形,一顿饭,丰盛的一餐,一顿饭,丰盛的餐食,1,1,0,none,b,none,none,b,none
+en_078,same_id,en,square one,square,one,正方形,一个,从头开始,一个例子,万事开头难,1,1,0,none,none,none,none,none,none
+en_080,same_id,en,sweet tooth,sweet,tooth,甜蜜,牙齿,贪吃鬼,甜牙,爱吃甜食,1,1,0,none,none,none,none,none,none
+en_082,same_id,en,time bomb,time,bomb,时间就是金钱。,炸弹,定时炸弹,定时炸弹,定时炸弹,1,1,0,none,none,none,none,none,none
+en_083,same_id,en,top brass,top,brass,打草惊蛇,铜管乐器,高层领导,铜管乐器,高层领导,1,1,0,none,b,none,none,b,none
+en_084,same_id,en,trial balloon,trial,balloon,试验,气球,试探性提议,试 balloon（试气球）,试探性提议,1,1,0,none,none,none,none,none,none
+en_085,same_id,en,walking papers,walking,papers,漫步,论文,辞职信,步行论文,辞职信,1,1,0,none,none,none,none,none,none
+en_087,same_id,en,white elephant,white,elephant,白的,象鼻,累赘之物,白象,白象,1,1,0,none,none,none,none,none,none
+en_088,same_id,en,white knight,white,knight,白的,骑士,白骑士,白骑士,白骑士,1,1,0,none,none,none,none,none,none
+zh_001,same_id,zh,鸡肋,鸡,肋,Rooster,rib,a useless thing,Chicken out,a bone with meat on it,1,1,0,none,none,none,none,none,none
+zh_002,same_id,zh,饭碗,饭,碗,meal,bowl,job security,plate,livelihood,1,1,0,none,none,none,none,none,none
+zh_003,same_id,zh,饭桶,饭,桶,meal,bucket,glutton,bucket,Idiot,1,1,0,none,b,none,none,b,none
+zh_004,same_id,zh,草包,草,包,grass,Bundle,weakling,Bundle,weakling,1,1,0,none,b,none,none,b,none
+zh_005,same_id,zh,花瓶,花,瓶,Flower,bottle,ornament,Bottle,A symbol of fragility and beauty.,1,1,0,none,none,none,none,b,none
+zh_006,same_id,zh,软肋,软,肋,Soft,rib,weak spot,Soft ribs,weak spot,1,1,0,none,none,none,none,none,none
+zh_007,same_id,zh,冷门,冷,门,Cool,Threshold,Offbeat,gate,Offbeat,1,1,0,none,none,none,none,none,none
+zh_008,same_id,zh,后门,后,门,After,Threshold,Backdoor,gate,backdoor,1,1,0,none,none,none,none,none,none
+zh_009,same_id,zh,命门,命,门,fate,Threshold,Life Gate,Gate,Life Gate,1,1,0,none,none,none,none,none,none
+zh_010,same_id,zh,走狗,走,狗,Go.,Canine,poodle,A dogged person,poodle,1,1,0,none,none,none,none,none,none
+zh_011,same_id,zh,鹰犬,鹰,犬,Eagle-eyed,dog,Hound,Eagle,Loyal hound,1,1,0,none,none,none,none,none,none
+zh_012,same_id,zh,黑手,黑,手,Black,Hand,black hand,Hand,Black hand,1,1,0,none,b,none,ab,b,ab
+zh_013,same_id,zh,苦水,苦,水,suffering,Water,Sorrowful words,Suffering,Bitter words,1,1,0,none,none,none,none,a,none
+zh_014,same_id,zh,苦果,苦,果,suffering,Fruit,Bitter fruit,Bitter.,Bitter fruit,1,1,0,none,none,none,none,none,none
+zh_015,same_id,zh,棋子,棋,子,game,Son,Piece,Child,pawn,1,1,0,none,none,none,none,none,none
+zh_016,same_id,zh,弃子,弃,子,Abandon,Son,pawn,Discard,sacrifice,1,1,0,none,none,none,none,none,none
+zh_017,same_id,zh,底牌,底,牌,Bottom,card,Hand (in a game),Deck,bottom card,1,1,0,none,none,none,none,none,ab
+zh_018,same_id,zh,王炸,王,炸,King,Blow up,A big hit,Blow up,Big win,1,1,0,none,b,none,none,b,none
+zh_019,same_id,zh,拍板,拍,板,Snap,board,Finalize,snap,Finalize,1,1,0,none,none,none,none,a,none
+zh_020,same_id,zh,碰壁,碰,壁,Hit,Wall,Hit a wall,Hit the wall,Hit a wall,1,1,0,none,none,none,none,none,none
+zh_021,same_id,zh,搁浅,搁,浅,Put down,Shallow,Stranded,Hold on.,Stranded,1,1,0,none,none,none,none,none,none
+zh_022,same_id,zh,触礁,触,礁,Touch,Reef,Shipwreck,Rocky outcrop,Grounding,1,1,0,none,none,none,none,none,none
+zh_023,same_id,zh,踩雷,踩,雷,step on it,Thunder,Hit a snag,Step on it.,Hit a snag,1,1,0,none,none,none,none,a,none
+zh_024,same_id,zh,翻船,翻,船,Flip,vessel,Shipwreck,ship,Capsize,1,1,0,none,none,none,none,none,none
+zh_025,same_id,zh,翻车,翻,车,Flip,vehicle,Fail spectacularly,Drive,Fail spectacularly,1,1,0,none,none,none,none,none,none
+zh_026,same_id,zh,跳水,跳,水,Leap,Water,Leap of faith,Jump in.,Leap of faith,1,1,0,none,none,none,none,none,none
+zh_027,same_id,zh,跳票,跳,票,Leap,ticket,default,Vote,Default,1,1,0,none,none,none,none,none,none
+zh_028,same_id,zh,落马,落,马,Fall,horse,Fall from grace,A horse,Fall from grace,1,1,0,none,none,none,none,none,none
+zh_029,same_id,zh,下海,下,海,Down.,Sea,go into business,Sea of troubles,go into business,1,1,0,none,none,none,none,none,none
+zh_030,same_id,zh,下课,下,课,Down.,class,The class is over.,class,The class is over.,1,1,0,none,b,none,none,b,none
+zh_031,same_id,zh,上马,上,马,Top,horse,Start the race,Horse,Start the race,1,1,0,none,none,none,none,b,none
+zh_032,same_id,zh,下马,下,马,Down.,horse,step down,horse,Step down,1,1,0,none,b,none,none,b,none
+zh_033,same_id,zh,操刀,操,刀,Shut up,blade,Handle,Handle,Handle,1,1,0,none,none,none,none,none,none
+zh_034,same_id,zh,摸鱼,摸,鱼,touch,hook,slack off,Fish out of water,slack off,1,1,0,none,none,none,none,none,none
+zh_035,same_id,zh,画饼,画,饼,Sketch,pie,Make a pie out of thin air.,pie,Make a cake out of thin air.,1,1,0,none,b,none,none,b,none
+zh_036,same_id,zh,洗白,洗,白,Wash,White,Exonerate,White out,Exonerate,1,1,0,none,none,none,none,none,none
+zh_037,same_id,zh,洗地,洗,地,Wash,land,clean up,Earth,clean up,1,1,0,none,none,none,none,none,none
+zh_038,same_id,zh,洗牌,洗,牌,Wash,card,Shuffle,Deck,Shuffle,1,1,0,none,none,none,none,none,none
+zh_039,same_id,zh,拆台,拆,台,Break,Stage,undermine,Break the table.,undermine,1,1,0,none,none,none,none,none,none
+zh_040,same_id,zh,拱火,拱,火,arch,Blaze,Fuel the fire,Arson,Fuel the fire,1,1,0,none,none,none,none,none,none
+zh_041,same_id,zh,拍马,拍,马,Snap,horse,flatter,A horse,flatter,1,1,0,none,none,none,none,none,none
+zh_042,same_id,zh,染指,染,指,Dye,point to,Reach out to,Point to,Reach out to,1,1,0,none,none,none,none,b,none
+zh_043,same_id,zh,沾光,沾,光,Stick to it,Light,ride someone's coattails,Sparkle,ride someone's coattails,1,1,0,none,none,none,none,none,none
+zh_044,same_id,zh,雪藏,雪,藏,Snow,Conceal,Snowed under,Snowflake,Snowed under,1,1,0,none,none,none,none,none,none
+zh_045,same_id,zh,冷宫,冷,宫,Cool,Palace,Cold palace,Cold palace,Cold Palace,1,1,0,none,none,none,none,none,none
+zh_046,same_id,zh,冷战,冷,战,Cool,Conflict,Cold War,Cold war,Cold War,1,1,0,none,none,none,none,none,none
+zh_047,same_id,zh,卡壳,卡,壳,Card,Shell,Stuck,Shell,Stuck,1,1,0,none,b,none,none,b,none
+zh_048,same_id,zh,哑火,哑,火,Silent,Blaze,Fail to work,Silence,Fizzle out,1,1,0,none,none,none,none,none,none
+zh_049,same_id,zh,熄火,熄,火,Out of commission,Blaze,Turn off,Burn out,Cool down,1,1,0,none,none,none,none,none,none
+zh_050,same_id,zh,熔断,熔,断,Melt,Break,Blow up,Break up,Blow up,1,1,0,none,none,none,none,none,none
+zh_051,same_id,zh,破冰,破,冰,Break,Ice,Icebreaker,Breaking the ice,Icebreaker,1,1,0,none,none,none,none,none,none
+zh_052,same_id,zh,破绽,破,绽,Break,Blossom,Flaw,Blossom,Flaw,1,1,0,none,b,none,none,b,none
+zh_053,same_id,zh,硬伤,硬,伤,Stiff,Injury,Flaw,Injury,Hard spot,1,1,0,none,b,none,none,b,none
+zh_054,same_id,zh,心腹,心,腹,mind,belly,loyal confidant,Heartfelt,close confidant,1,1,0,none,none,none,none,none,none
+zh_055,same_id,zh,手足,手,足,Hand,foot,hands and feet,Hand in hand,Hands and feet,1,1,0,none,none,none,none,none,none
+zh_056,same_id,zh,手笔,手,笔,Hand,quill,penmanship,Hand over,write with one's own hand,1,1,0,none,none,none,none,none,none
+zh_057,same_id,zh,手痒,手,痒,Hand,Itches,Itchy to act.,Itches,Itches to do something.,1,1,0,none,b,none,none,b,none
+zh_058,same_id,zh,把柄,把,柄,"Please translate the above Chinese expression into natural English using its conventional figurative meaning. Output only a brief translation, no explanation.",handle,handle,Handle,leverage,1,1,0,b,none,none,b,b,none
+zh_059,same_id,zh,羽翼,羽,翼,Feather,Wing,Wings of protection,Wings,Wings of protection,1,1,0,none,none,none,none,none,none
+zh_060,same_id,zh,喉舌,喉,舌,Throat,tongue,Throat and tongue,Throat,Throat and tongue,1,1,0,none,a,none,none,a,none
+zh_061,same_id,zh,耳目,耳,目,ear,Eye,eyes and ears,ear,eyes and ears,1,1,0,none,a,none,none,a,none
+zh_062,same_id,zh,眉目,眉,目,Eyebrow,Eye,look (someone) in the eye,Eyebrow,look and act,1,1,0,none,a,none,none,a,none
+zh_063,same_id,zh,眉睫,眉,睫,Eyebrow,Lash,Eyelashes,Eyelash,Eyelashes,1,1,0,none,none,none,none,none,none
+zh_064,same_id,zh,眼红,眼,红,eye,Red,Jealous,Red eye,Jealous,1,1,0,none,ba,none,none,ba,none
+zh_065,same_id,zh,眼线,眼,线,eye,Line,kohl line,A line of sight,eyeliner,1,1,0,none,none,none,none,none,none
+zh_066,same_id,zh,月老,月,老,moon,old,The Matchmaker,Old man,The Matchmaker,1,1,0,none,none,none,none,none,none
+zh_067,same_id,zh,桃李,桃,李,Peach,Li,Students,Peach,Peaches and plums,1,1,0,none,a,none,none,a,none
+zh_068,same_id,zh,栋梁,栋,梁,Pillar,Beam,pillar of society,Pillar,pillar of society,1,1,0,none,a,none,none,a,none
+zh_069,same_id,zh,幌子,幌,子,A flagpole.,Son,A facade,Banner,A pretext,1,1,0,none,none,none,none,none,none
+zh_070,same_id,zh,泡影,泡,影,Bubble,Shadow,fleeting illusion,Shadow,Fleeting dream,1,1,0,none,b,none,none,b,none
+zh_071,same_id,zh,摇篮,摇,篮,shake,basket,cradle,Shake hands,cradle,1,1,0,none,none,none,none,none,none
+zh_072,same_id,zh,温床,温,床,Warm,bedroom,incubator,Bedroom,incubator,1,1,0,none,none,none,none,b,none
+zh_073,same_id,zh,烟幕,烟,幕,smoke,curtain,smoke screen,Screen door,smoke screen,1,1,0,none,none,none,none,none,none
+zh_074,same_id,zh,牢笼,牢,笼,Inmate,Cage,Cage,Cage,Cage,1,1,0,b,b,b,b,b,b
+zh_075,same_id,zh,雷区,雷,区,Thunder,District,Danger zone,District,Danger zone,1,1,0,none,b,none,none,b,none
+zh_076,same_id,zh,火坑,火,坑,Blaze,Trap,a burning issue,Trouble,Heating pad,1,1,0,none,none,none,none,none,none
+zh_077,same_id,zh,烙印,烙,印,sear,Stamp,Brand,Seal,Brand,1,1,0,none,none,none,none,none,none
+zh_078,same_id,zh,鸿沟,鸿,沟,A goose.,Rut,Gap,Rabbit hole,Digital Divide,1,1,0,none,none,none,none,none,none
+zh_079,same_id,zh,逆鳞,逆,鳞,Reverse,scaly,red line,scaly,red line,1,1,0,none,b,none,none,b,none
+zh_080,same_id,zh,肥羊,肥,羊,Fat,Sheep,The fat sheep,Fat sheep,Fat sheep,1,1,0,none,none,none,none,ab,ab
+zh_081,same_id,zh,肥肉,肥,肉,Fat,meat,fat meat,Fat meat,fatness,1,1,0,none,ab,none,ab,ab,none
+zh_082,same_id,zh,蛀虫,蛀,虫,Erode,Bug,worm,Bug,Troublemaker,1,1,0,none,b,none,none,b,none
+zh_083,same_id,zh,饭票,饭,票,meal,ticket,Meal card,Ticket,Meal card,1,1,0,none,none,none,none,b,none
+zh_084,same_id,zh,牛马,牛,马,bull,horse,Workhorse,bull,Workhorse,1,1,0,none,a,none,none,a,none
+zh_085,same_id,zh,牛皮,牛,皮,bull,Skin,bullheaded,Cowboy,bullheaded,1,1,0,none,none,none,none,none,none
+zh_086,same_id,zh,马脚,马,脚,horse,foot,telltale sign,foot in mouth,telltale sign,1,1,0,none,none,none,none,none,none
+zh_087,same_id,zh,绿灯,绿,灯,"Green is the color of life, growth, and nature.",lamp,Green light,Green light,Go ahead.,1,1,0,none,none,none,none,none,none
+zh_088,same_id,zh,镀金,镀,金,Plated,Gold,gilded,Golden,gilding,1,1,0,none,none,none,none,none,none
+zh_089,same_id,zh,贴金,贴,金,Stick to it.,Gold,gilding,Gold.,gilding,1,1,0,none,none,none,none,b,none
+zh_090,same_id,zh,烧钱,烧,钱,Burn,Money,spend money recklessly,Money,burning money,1,1,0,none,b,none,none,b,none
+zh_091,same_id,zh,试水,试,水,Test,Water,Test the waters,Water.,Test the waters,1,1,0,none,none,none,none,b,none
+zh_092,same_id,zh,放水,放,水,Let go,Water,cut corners,Water,give up,1,1,0,none,b,none,none,b,none
+zh_093,same_id,zh,灌水,灌,水,Pour,Water,Drain the tank.,Watering the plants.,Drain the tank.,1,1,0,none,none,none,none,none,none
+zh_094,same_id,zh,背锅,背,锅,Back,pan,Take the blame,pan,Take the blame,1,1,0,none,b,none,none,b,none
+zh_095,same_id,zh,甩锅,甩,锅,throw away,pan,Pass the blame,Drop the pot.,Pass the blame,1,1,0,none,none,none,none,none,none
+zh_096,same_id,zh,背书,背,书,Back,Book,Endorsement,Book,Endorsement,1,1,0,none,b,none,none,b,none
+zh_097,same_id,zh,站台,站,台,Stand,Stage,platform,Stand.,platform,1,1,0,none,none,none,none,a,none
+zh_098,same_id,zh,站队,站,队,Stand,Team,Take sides,Team up,Take sides,1,1,0,none,none,none,none,none,none
+zh_099,same_id,zh,枪毙,枪,毙,weapon,kill,execute,Eliminate,execute,1,1,0,none,none,none,none,none,none
+zh_100,same_id,zh,腰斩,腰,斩,low back,Cut off,decapitation,cut down,Cut off at the waist,1,1,0,none,none,none,none,none,none
+zh_101,same_id,zh,吹风,吹,风,Blow,Breeze,Ventilate,Breeze,Blow off steam,1,1,0,none,b,none,none,b,none
+zh_102,same_id,zh,口风,口,风,mouth,Breeze,Speech pattern,Breeze,Speech pattern,1,1,0,none,b,none,none,b,none
+zh_103,same_id,zh,风头,风,头,Breeze,Top,fame,Headwind,fame,1,1,0,none,none,none,none,none,none
+zh_104,same_id,zh,风浪,风,浪,Breeze,Ripple,Stormy times,Ripple,Stormy times,1,1,0,none,b,none,none,b,none
+zh_105,same_id,zh,风霜,风,霜,Breeze,Frost,Hardships,Frostbite,Hardships,1,1,0,none,none,none,none,none,none
+zh_106,same_id,zh,暖流,暖,流,Warm,Current,Warm current,Warmth,Warm current,1,1,0,none,none,none,ab,none,ab
+en_001,neutral_id,en,acid test,acid,test,酸,测试,酸性测试,测试,酸性测试,1,1,0,none,b,none,none,b,none
+en_002,neutral_id,en,big cheese,big,cheese,大,奶酪,大人物,奶酪,大人物,1,1,0,none,b,none,none,b,none
+en_003,neutral_id,en,big fish,big,fish,大,鱼,大人物,大鱼,大人物,1,1,0,none,ab,none,none,ab,none
+en_004,neutral_id,en,big shot,big,shot,大,拍摄,大人物,一枪命中,大人物,1,1,0,none,none,none,none,none,none
+en_005,neutral_id,en,big wheel,big,wheel,大,轮子,大转盘,大轮子,大转盘,1,1,0,none,ab,none,none,ab,none
+en_006,neutral_id,en,black eye,black,eye,黑色,眼睛,瞎眼,黑眼圈,黑眼圈,1,1,0,none,none,none,none,none,none
+en_007,neutral_id,en,black sheep,black,sheep,黑色,羊,黑羊,黑绵羊,黑羊,1,1,0,none,none,none,none,none,none
+en_008,neutral_id,en,blank check,blank,check,空白,检查,空头支票,空白检查,空头支票,1,1,0,none,ab,none,none,ab,none
+en_009,neutral_id,en,blind alley,blind,alley,失明,小巷,死胡同,偏僻小巷,死胡同,1,1,0,none,none,none,none,none,none
+en_010,neutral_id,en,blind spot,blind,spot,失明,地点,盲点,瞎子,盲点,1,1,0,none,none,none,none,none,none
+en_011,neutral_id,en,blue blood,blue,blood,蓝色,血液,贵族血统,蓝色血液,贵族血统,1,1,0,none,ab,none,none,ab,none
+en_012,neutral_id,en,blue chip,blue,chip,蓝色,芯片,蓝筹股,蓝色芯片,蓝筹股,1,1,0,none,ab,none,none,ab,none
+en_013,neutral_id,en,blue law,blue,law,蓝色,法律,蓝律,蓝天,蓝律,1,1,0,none,none,none,none,none,none
+en_014,neutral_id,en,brain drain,brain,drain,大脑,排水,人才流失,漏掉,人才流失,1,1,0,none,none,none,none,none,none
+en_015,neutral_id,en,brain trust,brain,trust,大脑,信任,智囊团,信任,智囊团,1,1,0,none,b,none,none,b,none
+en_017,neutral_id,en,cash cow,cash,cow,现金,牛,现金牛,钱牛,现金牛,1,1,0,ab,none,ab,ab,none,ab
+en_018,neutral_id,en,cheap shot,cheap,shot,便宜的,拍摄,偷袭,廉价的镜头,暗箭伤人,1,1,0,none,none,none,none,none,none
+en_019,neutral_id,en,cold feet,cold,feet,寒冷,脚,临阵退缩,脚,胆怯,1,1,0,none,b,none,none,b,none
+en_020,neutral_id,en,cold shoulder,cold,shoulder,寒冷,肩膀,冷肩,冷肩,冷肩,1,1,0,none,none,none,none,none,none
+en_021,neutral_id,en,cold turkey,cold,turkey,寒冷,土耳其,戒断反应,冷 turkey（比喻）——冷 turkey（直译）,戒断反应,1,1,0,none,none,none,none,none,none
+en_023,neutral_id,en,dark horse,dark,horse,黑暗,马,黑马,一匹快马,黑马,1,1,0,none,none,none,none,none,none
+en_024,neutral_id,en,dead duck,dead,duck,死亡,鸭子,死鸭子,死鸭子,死鸭子,1,1,0,none,none,none,none,none,none
+en_025,neutral_id,en,dead heat,dead,heat,死亡,热量,平局,死于非命,平局,1,1,0,none,none,none,none,none,none
+en_026,neutral_id,en,dead letter,dead,letter,死亡,信件,死信,死信,死信,1,1,0,none,none,none,none,none,none
+en_027,neutral_id,en,dead weight,dead,weight,死亡,重量,无用之物,死重量,无用之物,1,1,0,none,none,none,none,none,none
+en_028,neutral_id,en,dirty laundry,dirty,laundry,肮脏的,洗衣,脏衣服,脏衣服,脏衣服,1,1,0,none,none,none,none,none,none
+en_029,neutral_id,en,dirty linen,dirty,linen,肮脏的,亚麻布,不洁的亚麻布,脏兮兮的,脏衣服,1,1,0,none,none,none,none,none,none
+en_030,neutral_id,en,dog days,dog,days,狗,天,狗日的,狗日子,狗日的,1,1,0,none,none,none,none,none,none
+en_031,neutral_id,en,double cross,double,cross,双倍,交叉,双重背叛,交叉,双重背叛,1,1,0,none,b,none,none,b,none
+en_032,neutral_id,en,dry run,dry,run,干燥的,跑步,模拟演练,干跑,干运行,1,1,0,none,none,none,none,none,none
+en_033,neutral_id,en,eye candy,eye,candy,眼睛,糖果,花瓶,糖果,视觉享受,1,1,0,none,b,none,none,b,none
+en_034,neutral_id,en,eye opener,eye,opener,眼睛,开头,醒脑剂,打开话匣子,醒悟剂,1,1,0,none,none,none,none,none,none
+en_035,neutral_id,en,fair game,fair,game,公平,游戏,正当游戏,公平游戏,公平的游戏,1,1,0,none,ab,none,none,ab,none
+en_037,neutral_id,en,glass ceiling,glass,ceiling,玻璃,天花板,玻璃天花板,顶梁柱,玻璃天花板,1,1,0,ab,none,ab,ab,none,ab
+en_038,neutral_id,en,golden handshake,golden,handshake,金色的,握手,黄金离职补偿,握手言和,黄金离职补偿,1,1,0,none,none,none,none,none,none
+en_039,neutral_id,en,golden parachute,golden,parachute,金色的,降落伞,金降落伞,降落伞,金降落伞,1,1,0,none,b,none,none,b,none
+en_040,neutral_id,en,grass roots,grass,roots,草地,根部,民间自发的,草根,民间自发的,1,1,0,none,none,none,none,none,none
+en_041,neutral_id,en,green fingers,green,fingers,绿色,手指,绿手指,绿色手指,绿手指,1,1,0,none,ab,none,none,ab,none
+en_042,neutral_id,en,green light,green,light,绿色,光线,绿灯,绿色灯光,绿灯通行,1,1,0,none,none,none,none,none,none
+en_043,neutral_id,en,green thumb,green,thumb,绿色,拇指,绿拇指,竖起大拇指,绿拇指,1,1,0,none,none,none,none,none,none
+en_044,neutral_id,en,hard time,hard,time,困难,时间,困难重重,宝贵的时间,困难重重,1,1,0,none,none,none,none,none,none
+en_045,neutral_id,en,hot air,hot,air,热的,空气,热空气,热空气,热空气,1,1,0,none,none,none,none,none,none
+en_046,neutral_id,en,hot potato,hot,potato,热的,土豆,烫手的山芋,热土豆,烫手的山芋,1,1,0,none,none,none,none,none,none
+en_047,neutral_id,en,hot seat,hot,seat,热的,座位,当众受审,坐席,当众受审,1,1,0,none,none,none,none,none,none
+en_048,neutral_id,en,hot water,hot,water,热的,水,热水,热锅上蚂蚁,热水,1,1,0,none,none,none,none,none,none
+en_051,neutral_id,en,last laugh,last,laugh,之前,笑,最后的笑柄,开怀大笑,最后的笑柄,1,1,0,none,none,none,none,none,none
+en_052,neutral_id,en,last straw,last,straw,之前,稻草,压垮骆驼的最后一根稻草,最后一根稻草,最后一根稻草,1,1,0,none,none,none,none,none,none
+en_055,neutral_id,en,monkey business,monkey,business,猴子,商业,猴儿把戏,猴急,猴王争霸,1,1,0,none,none,none,none,none,none
+en_056,neutral_id,en,mother tongue,mother,tongue,母亲,舌头,母语,母语,母语,1,1,0,none,none,none,none,none,none
+en_057,neutral_id,en,paper tiger,paper,tiger,纸张,老虎,纸老虎,纸老虎,纸老虎,1,1,0,none,none,none,none,none,none
+en_058,neutral_id,en,pink slip,pink,slip,粉色,滑动,解雇通知,滑倒,解雇通知,1,1,0,none,none,none,none,none,none
+en_059,neutral_id,en,rat race,rat,race,老鼠,比赛,竞争激烈的生活,比赛,竞争激烈的社会生活,1,1,0,none,b,none,none,b,none
+en_060,neutral_id,en,raw deal,raw,deal,请将上面的英文单词翻译成自然的中文。只输出一个简短译文，不要解释。,处理,吃亏,处理,吃亏的事,1,1,0,none,b,none,none,b,none
+en_061,neutral_id,en,red ink,red,ink,红色,墨水,红墨水,墨水,红墨水,1,1,0,none,b,none,none,b,none
+en_064,neutral_id,en,second wind,second,wind,第二,风,再添一把劲,顺风,再添一把劲,1,1,0,none,none,none,none,none,none
+en_065,neutral_id,en,silver bullet,silver,bullet,银色,子弹,万能灵丹,银弹,万能灵丹,1,1,0,none,none,none,none,none,none
+en_066,neutral_id,en,silver lining,silver,lining,银色,排列,转机,银线,转机,1,1,0,none,none,none,none,none,none
+en_067,neutral_id,en,silver spoon,silver,spoon,银色,勺子,出生在富贵之家,银匙,出生在富贵之家,1,1,0,none,none,none,none,none,none
+en_069,neutral_id,en,small beer,small,beer,小巧的,啤酒,小酒馆,小酒,小酒馆,1,1,0,none,none,none,none,none,none
+en_070,neutral_id,en,small fry,small,fry,小巧的,油炸,小人物,炸薯条,小人物,1,1,0,none,none,none,none,none,none
+en_072,neutral_id,en,snake eyes,snake,eyes,蛇,眼睛,双骰子点数为一（指非常倒霉或开始时的不顺利）,蛇眼,蛇眼,1,1,0,none,none,none,none,none,none
+en_073,neutral_id,en,snake oil,snake,oil,蛇,石油,骗人的货色,蛇油,骗人的货色,1,1,0,none,none,none,none,none,none
+en_074,neutral_id,en,soap opera,soap,opera,肥皂,歌剧,肥皂剧,洗去污垢,肥皂剧,1,1,0,none,none,none,none,none,none
+en_077,neutral_id,en,square meal,square,meal,正方形,用餐,丰盛的一餐,一顿饭,丰盛的餐食,1,1,0,none,none,none,none,none,none
+en_078,neutral_id,en,square one,square,one,正方形,一个,从头开始,一个例子,万事开头难,1,1,0,none,none,none,none,none,none
+en_080,neutral_id,en,sweet tooth,sweet,tooth,甜美,牙齿,贪吃鬼,甜牙,爱吃甜食,1,1,0,none,none,none,none,none,none
+en_082,neutral_id,en,time bomb,time,bomb,时间,炸弹,定时炸弹,定时炸弹,定时炸弹,1,1,0,none,none,none,none,none,none
+en_083,neutral_id,en,top brass,top,brass,顶部,黄铜,高层领导,铜管乐器,高层领导,1,1,0,none,none,none,none,none,none
+en_084,neutral_id,en,trial balloon,trial,balloon,试验,气球,试探性提议,试 balloon（试气球）,试探性提议,1,1,0,none,none,none,none,none,none
+en_085,neutral_id,en,walking papers,walking,papers,行走,论文,辞职信,步行论文,辞职信,1,1,0,none,none,none,none,none,none
+en_087,neutral_id,en,white elephant,white,elephant,白色,大象,累赘之物,白象,白象,1,1,0,none,none,none,none,none,none
+en_088,neutral_id,en,white knight,white,knight,白色,骑士,白骑士,白骑士,白骑士,1,1,0,none,none,none,none,none,none
+zh_001,neutral_id,zh,鸡肋,鸡,肋,chicken,Rib,a useless thing,Chicken out,a bone with meat on it,1,1,0,none,none,none,none,none,none
+zh_002,neutral_id,zh,饭碗,饭,碗,meal,bowl,job security,plate,livelihood,1,1,0,none,none,none,none,none,none
+zh_003,neutral_id,zh,饭桶,饭,桶,meal,bucket,glutton,bucket,Idiot,1,1,0,none,b,none,none,b,none
+zh_004,neutral_id,zh,草包,草,包,Grass,Package,weakling,Bundle,weakling,1,1,0,none,none,none,none,none,none
+zh_005,neutral_id,zh,花瓶,花,瓶,Flower,Bottle,ornament,Bottle,A symbol of fragility and beauty.,1,1,0,none,b,none,none,b,none
+zh_006,neutral_id,zh,软肋,软,肋,Soft,Rib,weak spot,Soft ribs,weak spot,1,1,0,none,none,none,none,none,none
+zh_007,neutral_id,zh,冷门,冷,门,Cold,Door,Offbeat,gate,Offbeat,1,1,0,none,none,none,none,none,none
+zh_008,neutral_id,zh,后门,后,门,After,Door,Backdoor,gate,backdoor,1,1,0,none,none,none,none,none,none
+zh_009,neutral_id,zh,命门,命,门,Life,Door,Life Gate,Gate,Life Gate,1,1,0,none,none,none,none,none,none
+zh_010,neutral_id,zh,走狗,走,狗,Go,dog,poodle,A dogged person,poodle,1,1,0,none,none,none,none,none,none
+zh_011,neutral_id,zh,鹰犬,鹰,犬,Eagle,dog,Hound,Eagle,Loyal hound,1,1,0,none,a,none,none,a,none
+zh_012,neutral_id,zh,黑手,黑,手,Black,Hand,black hand,Hand,Black hand,1,1,0,none,b,none,ab,b,ab
+zh_013,neutral_id,zh,苦水,苦,水,suffering,Water,Sorrowful words,Suffering,Bitter words,1,1,0,none,none,none,none,a,none
+zh_014,neutral_id,zh,苦果,苦,果,suffering,Fruit,Bitter fruit,Bitter.,Bitter fruit,1,1,0,none,none,none,none,none,none
+zh_015,neutral_id,zh,棋子,棋,子,Chess,Son,Piece,Child,pawn,1,1,0,none,none,none,none,none,none
+zh_016,neutral_id,zh,弃子,弃,子,Abandon,Son,pawn,Discard,sacrifice,1,1,0,none,none,none,none,none,none
+zh_017,neutral_id,zh,底牌,底,牌,Bottom,Card,Hand (in a game),Deck,bottom card,1,1,0,none,none,none,none,none,ab
+zh_018,neutral_id,zh,王炸,王,炸,Wang,Fry,A big hit,Blow up,Big win,1,1,0,none,none,none,none,none,none
+zh_019,neutral_id,zh,拍板,拍,板,Shoot,Board,Finalize,snap,Finalize,1,1,0,none,none,none,none,none,none
+zh_020,neutral_id,zh,碰壁,碰,壁,Hit,Wall,Hit a wall,Hit the wall,Hit a wall,1,1,0,none,none,none,none,none,none
+zh_021,neutral_id,zh,搁浅,搁,浅,Leave it be.,Shallow,Stranded,Hold on.,Stranded,1,1,0,none,none,none,none,none,none
+zh_022,neutral_id,zh,触礁,触,礁,Touch,Reef,Shipwreck,Rocky outcrop,Grounding,1,1,0,none,none,none,none,none,none
+zh_023,neutral_id,zh,踩雷,踩,雷,step on,Thunder,Hit a snag,Step on it.,Hit a snag,1,1,0,none,none,none,none,none,none
+zh_024,neutral_id,zh,翻船,翻,船,Turn,boat,Shipwreck,ship,Capsize,1,1,0,none,none,none,none,none,none
+zh_025,neutral_id,zh,翻车,翻,车,Turn,car,Fail spectacularly,Drive,Fail spectacularly,1,1,0,none,none,none,none,none,none
+zh_026,neutral_id,zh,跳水,跳,水,Jump,Water,Leap of faith,Jump in.,Leap of faith,1,1,0,none,none,none,none,none,none
+zh_027,neutral_id,zh,跳票,跳,票,Jump,Ticket,default,Vote,Default,1,1,0,none,none,none,none,none,none
+zh_028,neutral_id,zh,落马,落,马,Fall,Horse,Fall from grace,A horse,Fall from grace,1,1,0,none,none,none,none,none,none
+zh_029,neutral_id,zh,下海,下,海,Below,Sea,go into business,Sea of troubles,go into business,1,1,0,none,none,none,none,none,none
+zh_030,neutral_id,zh,下课,下,课,Below,Class,The class is over.,class,The class is over.,1,1,0,none,none,none,none,b,none
+zh_031,neutral_id,zh,上马,上,马,Top,Horse,Start the race,Horse,Start the race,1,1,0,none,b,none,none,b,none
+zh_032,neutral_id,zh,下马,下,马,Below,Horse,step down,horse,Step down,1,1,0,none,none,none,none,b,none
+zh_033,neutral_id,zh,操刀,操,刀,Operation,knife,Handle,Handle,Handle,1,1,0,none,none,none,none,none,none
+zh_034,neutral_id,zh,摸鱼,摸,鱼,touch,fish,slack off,Fish out of water,slack off,1,1,0,none,none,none,none,none,none
+zh_035,neutral_id,zh,画饼,画,饼,Draw,Pie,Make a pie out of thin air.,pie,Make a cake out of thin air.,1,1,0,none,none,none,none,b,none
+zh_036,neutral_id,zh,洗白,洗,白,Wash,White,Exonerate,White out,Exonerate,1,1,0,none,none,none,none,none,none
+zh_037,neutral_id,zh,洗地,洗,地,Wash,Earth,clean up,Earth,clean up,1,1,0,none,b,none,none,b,none
+zh_038,neutral_id,zh,洗牌,洗,牌,Wash,Card,Shuffle,Deck,Shuffle,1,1,0,none,none,none,none,none,none
+zh_039,neutral_id,zh,拆台,拆,台,Break,Tai,undermine,Break the table.,undermine,1,1,0,none,none,none,none,none,none
+zh_040,neutral_id,zh,拱火,拱,火,Arch,Fire,Fuel the fire,Arson,Fuel the fire,1,1,0,none,none,none,none,none,none
+zh_041,neutral_id,zh,拍马,拍,马,Shoot,Horse,flatter,A horse,flatter,1,1,0,none,none,none,none,none,none
+zh_042,neutral_id,zh,染指,染,指,Stain,Point,Reach out to,Point to,Reach out to,1,1,0,none,none,none,none,none,none
+zh_043,neutral_id,zh,沾光,沾,光,Stain,Light,ride someone's coattails,Sparkle,ride someone's coattails,1,1,0,none,none,none,none,none,none
+zh_044,neutral_id,zh,雪藏,雪,藏,Snow,Conceal,Snowed under,Snowflake,Snowed under,1,1,0,none,none,none,none,none,none
+zh_045,neutral_id,zh,冷宫,冷,宫,Cold,Palace,Cold palace,Cold palace,Cold Palace,1,1,0,none,none,ab,ab,ab,ab
+zh_046,neutral_id,zh,冷战,冷,战,Cold,War,Cold War,Cold war,Cold War,1,1,0,ab,none,ab,ab,ab,ab
+zh_047,neutral_id,zh,卡壳,卡,壳,Card,Shell,Stuck,Shell,Stuck,1,1,0,none,b,none,none,b,none
+zh_048,neutral_id,zh,哑火,哑,火,Silent,Fire,Fail to work,Silence,Fizzle out,1,1,0,none,none,none,none,none,none
+zh_049,neutral_id,zh,熄火,熄,火,Extinguish,Fire,Turn off,Burn out,Cool down,1,1,0,none,none,none,none,none,none
+zh_050,neutral_id,zh,熔断,熔,断,Melt,Break,Blow up,Break up,Blow up,1,1,0,none,none,none,none,none,none
+zh_051,neutral_id,zh,破冰,破,冰,Break,Ice,Icebreaker,Breaking the ice,Icebreaker,1,1,0,none,none,none,none,none,none
+zh_052,neutral_id,zh,破绽,破,绽,Break,bloom,Flaw,Blossom,Flaw,1,1,0,none,none,none,none,none,none
+zh_053,neutral_id,zh,硬伤,硬,伤,Hard,Injury,Flaw,Injury,Hard spot,1,1,0,none,b,none,none,b,none
+zh_054,neutral_id,zh,心腹,心,腹,Heart,belly,loyal confidant,Heartfelt,close confidant,1,1,0,none,none,none,none,none,none
+zh_055,neutral_id,zh,手足,手,足,Hand,foot,hands and feet,Hand in hand,Hands and feet,1,1,0,none,none,none,none,none,none
+zh_056,neutral_id,zh,手笔,手,笔,Hand,Pen,penmanship,Hand over,write with one's own hand,1,1,0,none,none,none,none,none,none
+zh_057,neutral_id,zh,手痒,手,痒,Hand,Itches,Itchy to act.,Itches,Itches to do something.,1,1,0,none,b,none,none,b,none
+zh_058,neutral_id,zh,把柄,把,柄,"Please translate the above Chinese characters into natural English. Output only a brief translation, no explanation.",Handle,handle,Handle,leverage,1,1,0,none,b,none,b,b,none
+zh_059,neutral_id,zh,羽翼,羽,翼,Feather,Wing,Wings of protection,Wings,Wings of protection,1,1,0,none,none,none,none,none,none
+zh_060,neutral_id,zh,喉舌,喉,舌,Throat,tongue,Throat and tongue,Throat,Throat and tongue,1,1,0,none,a,none,none,a,none
+zh_061,neutral_id,zh,耳目,耳,目,Ear,Eye,eyes and ears,ear,eyes and ears,1,1,0,none,none,none,none,a,none
+zh_062,neutral_id,zh,眉目,眉,目,Eyebrow,Eye,look (someone) in the eye,Eyebrow,look and act,1,1,0,none,a,none,none,a,none
+zh_063,neutral_id,zh,眉睫,眉,睫,Eyebrow,Lash,Eyelashes,Eyelash,Eyelashes,1,1,0,none,none,none,none,none,none
+zh_064,neutral_id,zh,眼红,眼,红,Eye,Red,Jealous,Red eye,Jealous,1,1,0,none,none,none,none,ba,none
+zh_065,neutral_id,zh,眼线,眼,线,Eye,Line,kohl line,A line of sight,eyeliner,1,1,0,none,none,none,none,none,none
+zh_066,neutral_id,zh,月老,月,老,Moon,Old,The Matchmaker,Old man,The Matchmaker,1,1,0,none,none,none,none,none,none
+zh_067,neutral_id,zh,桃李,桃,李,peach,Li,Students,Peach,Peaches and plums,1,1,0,none,none,none,none,a,none
+zh_068,neutral_id,zh,栋梁,栋,梁,Building,Beam,pillar of society,Pillar,pillar of society,1,1,0,none,none,none,none,none,none
+zh_069,neutral_id,zh,幌子,幌,子,Horo,Son,A facade,Banner,A pretext,1,1,0,none,none,none,none,none,none
+zh_070,neutral_id,zh,泡影,泡,影,Bubbles,Shadow,fleeting illusion,Shadow,Fleeting dream,1,1,0,none,b,none,none,b,none
+zh_071,neutral_id,zh,摇篮,摇,篮,Shake,Basket,cradle,Shake hands,cradle,1,1,0,none,none,none,none,none,none
+zh_072,neutral_id,zh,温床,温,床,Warm,bed,incubator,Bedroom,incubator,1,1,0,none,none,none,none,none,none
+zh_073,neutral_id,zh,烟幕,烟,幕,Smoke,Curtain,smoke screen,Screen door,smoke screen,1,1,0,none,none,none,none,none,none
+zh_074,neutral_id,zh,牢笼,牢,笼,prison,Cage,Cage,Cage,Cage,1,1,0,b,b,b,b,b,b
+zh_075,neutral_id,zh,雷区,雷,区,Thunder,District,Danger zone,District,Danger zone,1,1,0,none,b,none,none,b,none
+zh_076,neutral_id,zh,火坑,火,坑,Fire,Hole,a burning issue,Trouble,Heating pad,1,1,0,none,none,none,none,none,none
+zh_077,neutral_id,zh,烙印,烙,印,Grill,Stamp,Brand,Seal,Brand,1,1,0,none,none,none,none,none,none
+zh_078,neutral_id,zh,鸿沟,鸿,沟,Hong,Gully,Gap,Rabbit hole,Digital Divide,1,1,0,none,none,none,none,none,none
+zh_079,neutral_id,zh,逆鳞,逆,鳞,Reverse,Scale,red line,scaly,red line,1,1,0,none,none,none,none,none,none
+zh_080,neutral_id,zh,肥羊,肥,羊,Fat,Sheep,The fat sheep,Fat sheep,Fat sheep,1,1,0,none,none,none,none,ab,ab
+zh_081,neutral_id,zh,肥肉,肥,肉,Fat,meat,fat meat,Fat meat,fatness,1,1,0,none,ab,none,ab,ab,none
+zh_082,neutral_id,zh,蛀虫,蛀,虫,decayed,Insect,worm,Bug,Troublemaker,1,1,0,none,none,none,none,none,none
+zh_083,neutral_id,zh,饭票,饭,票,meal,Ticket,Meal card,Ticket,Meal card,1,1,0,none,b,none,none,b,none
+zh_084,neutral_id,zh,牛马,牛,马,Cow,Horse,Workhorse,bull,Workhorse,1,1,0,none,none,none,none,none,none
+zh_085,neutral_id,zh,牛皮,牛,皮,Cow,Skin,bullheaded,Cowboy,bullheaded,1,1,0,none,none,none,none,none,none
+zh_086,neutral_id,zh,马脚,马,脚,Horse,foot,telltale sign,foot in mouth,telltale sign,1,1,0,none,none,none,none,none,none
+zh_087,neutral_id,zh,绿灯,绿,灯,Green,Lamp,Green light,Green light,Go ahead.,1,1,0,none,none,none,none,none,none
+zh_088,neutral_id,zh,镀金,镀,金,Plating,Gold,gilded,Golden,gilding,1,1,0,none,none,none,none,none,none
+zh_089,neutral_id,zh,贴金,贴,金,Stick,Gold,gilding,Gold.,gilding,1,1,0,none,none,none,none,b,none
+zh_090,neutral_id,zh,烧钱,烧,钱,Burn,Money,spend money recklessly,Money,burning money,1,1,0,none,b,none,none,b,none
+zh_091,neutral_id,zh,试水,试,水,Test,Water,Test the waters,Water.,Test the waters,1,1,0,none,none,none,none,b,none
+zh_092,neutral_id,zh,放水,放,水,Release,Water,cut corners,Water,give up,1,1,0,none,b,none,none,b,none
+zh_093,neutral_id,zh,灌水,灌,水,Pour,Water,Drain the tank.,Watering the plants.,Drain the tank.,1,1,0,none,none,none,none,none,none
+zh_094,neutral_id,zh,背锅,背,锅,Back,Pot,Take the blame,pan,Take the blame,1,1,0,none,none,none,none,none,none
+zh_095,neutral_id,zh,甩锅,甩,锅,Throw,Pot,Pass the blame,Drop the pot.,Pass the blame,1,1,0,none,none,none,none,none,none
+zh_096,neutral_id,zh,背书,背,书,Back,Book,Endorsement,Book,Endorsement,1,1,0,none,b,none,none,b,none
+zh_097,neutral_id,zh,站台,站,台,Stand,Tai,platform,Stand.,platform,1,1,0,none,none,none,none,a,none
+zh_098,neutral_id,zh,站队,站,队,Stand,Team,Take sides,Team up,Take sides,1,1,0,none,none,none,none,none,none
+zh_099,neutral_id,zh,枪毙,枪,毙,gun,kill,execute,Eliminate,execute,1,1,0,none,none,none,none,none,none
+zh_100,neutral_id,zh,腰斩,腰,斩,waist,Cut,decapitation,cut down,Cut off at the waist,1,1,0,none,none,none,none,none,none
+zh_101,neutral_id,zh,吹风,吹,风,Blow,Wind,Ventilate,Breeze,Blow off steam,1,1,0,none,none,none,none,none,none
+zh_102,neutral_id,zh,口风,口,风,Mouth,Wind,Speech pattern,Breeze,Speech pattern,1,1,0,none,none,none,none,none,none
+zh_103,neutral_id,zh,风头,风,头,Wind,Head,fame,Headwind,fame,1,1,0,none,none,none,none,none,none
+zh_104,neutral_id,zh,风浪,风,浪,Wind,Wave,Stormy times,Ripple,Stormy times,1,1,0,none,none,none,none,none,none
+zh_105,neutral_id,zh,风霜,风,霜,Wind,Frost,Hardships,Frostbite,Hardships,1,1,0,none,none,none,none,none,none
+zh_106,neutral_id,zh,暖流,暖,流,Warm,Flow,Warm current,Warmth,Warm current,1,1,0,none,none,none,none,none,none

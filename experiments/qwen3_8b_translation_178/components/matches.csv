@@ -1,0 +1,44 @@
+﻿id,lang,phrase,a_alone,b_alone,base,block,control,exact_block,new_vs_base
+en_001,en,acid test,酸的,测试,酸性测试,测试,酸性测试,b,1
+en_002,en,big cheese,巨大,奶酪,大人物,奶酪,大人物,b,1
+en_004,en,big shot,巨大,一枪命中,大人物,一枪命中,大人物,b,1
+en_013,en,blue law,蓝天,打草惊蛇,蓝律,蓝天,蓝律,a,1
+en_015,en,brain trust,大脑,信任,智囊团,信任,智囊团,b,1
+en_019,en,cold feet,寒冷,脚,临阵退缩,脚,胆怯,b,1
+en_033,en,eye candy,眼睛,糖果,花瓶,糖果,视觉享受,b,1
+en_039,en,golden parachute,黄金般的（比喻义）,降落伞,金降落伞,降落伞,金降落伞,b,1
+en_058,en,pink slip,粉红,滑倒,解雇通知,滑倒,解雇通知,b,1
+en_059,en,rat race,老鼠,比赛,竞争激烈的生活,比赛,竞争激烈的社会生活,b,1
+en_060,en,raw deal,打草惊蛇,处理,吃亏,处理,吃亏的事,b,1
+en_070,en,small fry,小的,炸薯条,小人物,炸薯条,小人物,b,1
+en_074,en,soap opera,洗去污垢,唱 opera（歌剧）,肥皂剧,洗去污垢,肥皂剧,a,1
+en_083,en,top brass,打草惊蛇,铜管乐器,高层领导,铜管乐器,高层领导,b,1
+zh_003,zh,饭桶,meal,bucket,glutton,bucket,Idiot,b,1
+zh_004,zh,草包,grass,Bundle,weakling,Bundle,weakling,b,1
+zh_012,zh,黑手,Black,Hand,black hand,Hand,Black hand,b,1
+zh_018,zh,王炸,King,Blow up,A big hit,Blow up,Big win,b,1
+zh_030,zh,下课,Down.,class,The class is over.,class,The class is over.,b,1
+zh_032,zh,下马,Down.,horse,step down,horse,Step down,b,1
+zh_035,zh,画饼,Sketch,pie,Make a pie out of thin air.,pie,Make a cake out of thin air.,b,1
+zh_047,zh,卡壳,Card,Shell,Stuck,Shell,Stuck,b,1
+zh_052,zh,破绽,Break,Blossom,Flaw,Blossom,Flaw,b,1
+zh_053,zh,硬伤,Stiff,Injury,Flaw,Injury,Hard spot,b,1
+zh_057,zh,手痒,Hand,Itches,Itchy to act.,Itches,Itches to do something.,b,1
+zh_060,zh,喉舌,Throat,tongue,Throat and tongue,Throat,Throat and tongue,a,1
+zh_061,zh,耳目,ear,Eye,eyes and ears,ear,eyes and ears,a,1
+zh_062,zh,眉目,Eyebrow,Eye,look (someone) in the eye,Eyebrow,look and act,a,1
+zh_067,zh,桃李,Peach,Li,Students,Peach,Peaches and plums,a,1
+zh_068,zh,栋梁,Pillar,Beam,pillar of society,Pillar,pillar of society,a,1
+zh_070,zh,泡影,Bubble,Shadow,fleeting illusion,Shadow,Fleeting dream,b,1
+zh_074,zh,牢笼,Inmate,Cage,Cage,Cage,Cage,b,0
+zh_075,zh,雷区,Thunder,District,Danger zone,District,Danger zone,b,1
+zh_079,zh,逆鳞,Reverse,scaly,red line,scaly,red line,b,1
+zh_082,zh,蛀虫,Erode,Bug,worm,Bug,Troublemaker,b,1
+zh_084,zh,牛马,bull,horse,Workhorse,bull,Workhorse,a,1
+zh_090,zh,烧钱,Burn,Money,spend money recklessly,Money,burning money,b,1
+zh_092,zh,放水,Let go,Water,cut corners,Water,give up,b,1
+zh_094,zh,背锅,Back,pan,Take the blame,pan,Take the blame,b,1
+zh_096,zh,背书,Back,Book,Endorsement,Book,Endorsement,b,1
+zh_101,zh,吹风,Blow,Breeze,Ventilate,Breeze,Blow off steam,b,1
+zh_102,zh,口风,mouth,Breeze,Speech pattern,Breeze,Speech pattern,b,1
+zh_104,zh,风浪,Breeze,Ripple,Stormy times,Ripple,Stormy times,b,1
