@@ -1,0 +1,128 @@
+{
+  "en": {
+    "completion": {
+      "n": 1440,
+      "baseline_correct": 863,
+      "variant_correct": 548,
+      "baseline_accuracy": 59.93055555555556,
+      "variant_accuracy": 38.05555555555556,
+      "gain_pp": -21.875,
+      "wrong_to_correct": 132,
+      "correct_to_wrong": 447
+    },
+    "completion_token_ids_preserved": {
+      "n": 1440,
+      "baseline_correct": 863,
+      "variant_correct": 548,
+      "baseline_accuracy": 59.93055555555556,
+      "variant_accuracy": 38.05555555555556,
+      "gain_pp": -21.875,
+      "wrong_to_correct": 132,
+      "correct_to_wrong": 447
+    },
+    "quoted": {
+      "n": 1440,
+      "baseline_correct": 863,
+      "variant_correct": 1125,
+      "baseline_accuracy": 59.93055555555556,
+      "variant_accuracy": 78.125,
+      "gain_pp": 18.194444444444443,
+      "wrong_to_correct": 284,
+      "correct_to_wrong": 22
+    },
+    "quoted_token_ids_preserved": {
+      "n": 1380,
+      "baseline_correct": 840,
+      "variant_correct": 1088,
+      "baseline_accuracy": 60.869565217391305,
+      "variant_accuracy": 78.84057971014492,
+      "gain_pp": 17.971014492753625,
+      "wrong_to_correct": 270,
+      "correct_to_wrong": 22
+    }
+  },
+  "zh": {
+    "completion": {
+      "n": 2120,
+      "baseline_correct": 499,
+      "variant_correct": 298,
+      "baseline_accuracy": 23.537735849056602,
+      "variant_accuracy": 14.056603773584905,
+      "gain_pp": -9.481132075471699,
+      "wrong_to_correct": 160,
+      "correct_to_wrong": 361
+    },
+    "completion_token_ids_preserved": {
+      "n": 2120,
+      "baseline_correct": 499,
+      "variant_correct": 298,
+      "baseline_accuracy": 23.537735849056602,
+      "variant_accuracy": 14.056603773584905,
+      "gain_pp": -9.481132075471699,
+      "wrong_to_correct": 160,
+      "correct_to_wrong": 361
+    },
+    "quoted": {
+      "n": 2120,
+      "baseline_correct": 499,
+      "variant_correct": 1148,
+      "baseline_accuracy": 23.537735849056602,
+      "variant_accuracy": 54.15094339622642,
+      "gain_pp": 30.61320754716981,
+      "wrong_to_correct": 740,
+      "correct_to_wrong": 91
+    },
+    "quoted_token_ids_preserved": {
+      "n": 2120,
+      "baseline_correct": 499,
+      "variant_correct": 1148,
+      "baseline_accuracy": 23.537735849056602,
+      "variant_accuracy": 54.15094339622642,
+      "gain_pp": 30.61320754716981,
+      "wrong_to_correct": 740,
+      "correct_to_wrong": 91
+    }
+  },
+  "all": {
+    "completion": {
+      "n": 3560,
+      "baseline_correct": 1362,
+      "variant_correct": 846,
+      "baseline_accuracy": 38.258426966292134,
+      "variant_accuracy": 23.764044943820224,
+      "gain_pp": -14.49438202247191,
+      "wrong_to_correct": 292,
+      "correct_to_wrong": 808
+    },
+    "completion_token_ids_preserved": {
+      "n": 3560,
+      "baseline_correct": 1362,
+      "variant_correct": 846,
+      "baseline_accuracy": 38.258426966292134,
+      "variant_accuracy": 23.764044943820224,
+      "gain_pp": -14.49438202247191,
+      "wrong_to_correct": 292,
+      "correct_to_wrong": 808
+    },
+    "quoted": {
+      "n": 3560,
+      "baseline_correct": 1362,
+      "variant_correct": 2273,
+      "baseline_accuracy": 38.258426966292134,
+      "variant_accuracy": 63.848314606741575,
+      "gain_pp": 25.589887640449437,
+      "wrong_to_correct": 1024,
+      "correct_to_wrong": 113
+    },
+    "quoted_token_ids_preserved": {
+      "n": 3500,
+      "baseline_correct": 1339,
+      "variant_correct": 2236,
+      "baseline_accuracy": 38.25714285714286,
+      "variant_accuracy": 63.885714285714286,
+      "gain_pp": 25.62857142857143,
+      "wrong_to_correct": 1010,
+      "correct_to_wrong": 113
+    }
+  }
+}
