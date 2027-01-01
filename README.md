@@ -8,6 +8,8 @@
 
 ## 从哪里开始
 
+- [Hybrid 卷积身份信息消融](experiments/hybrid_conv_identity/)：五个冻结 checkpoint 的卷积删除、身份替换及路径对照，含全部逐题结果、代码和核验报告。
+
 - [Qwen3-8B 续写与三元组引号实验](experiments/qwen3_completion_quotes_20261230/)：同一批 3,560 题的原问法、直接续写和整体加引号对照，含全部 10,680 个输出、评分记录和运行代码。
 
 - [Qwen3-8B 词对与单成分译文比较](experiments/qwen3_8b_translation_178/components/) 收录 692 条单成分回答。在原提示下，完整回答与单独成分译文完全相同的题数从 2/178 增至 43/178。

@@ -1,0 +1,13 @@
+{
+  "seed": 104,
+  "weights_sha256": "0eb6ad170bda7affe3231fd2db998ee374d0a14cbbac137a08b8b320d0fd9d3e",
+  "archived_prediction_differences": 0,
+  "archived_n": 7680,
+  "max_noop_logit_error": 0.0,
+  "max_b_state_error": 0.0,
+  "max_untargeted_conv_error": 0.0,
+  "max_untouched_qk_error": 0.0,
+  "max_patch_formula_error": 8.847564458847046e-08,
+  "max_b_state_error_all_layers": 0.0,
+  "elapsed_seconds": 13.729435682296753
+}

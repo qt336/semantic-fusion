@@ -1,0 +1,44 @@
+{
+  "variants": [
+    "baseline",
+    "noop",
+    "zero_v_forward",
+    "zero_v_lag1",
+    "zero_v_lag2",
+    "zero_a_v_future",
+    "swap_v_forward",
+    "swap2_v_forward",
+    "swap_a_v_future"
+  ],
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "epoch": 1200,
+  "pair_list": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "random_seed": "41800+model_seed",
+  "scope": "block 0 source-b convolution contributions only; forward taps at b+1 and b+2; all other computations rerun normally",
+  "precision": "float32, TF32 disabled, math SDPA",
+  "batch_size": 256,
+  "seed104": "known terminal loss spike; report all seeds and additionally 101,102,103,105",
+  "no_training": true,
+  "torch": "2.3.0+cu121",
+  "model_source_sha256": "42ce4b1390b3ba282bcf0d651193d9c336a02777e8ed759faa863cc4b85fe91d",
+  "script_sha256": "04e8d027e82d80bb434af831d31cdcd314514352b3162a63e204186c2001b9cd"
+}
